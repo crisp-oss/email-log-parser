@@ -185,6 +185,11 @@ export interface EmailLogData {
   fields: Record<string, string>;
 }
 
+export interface EmailLogResponseResult {
+  response: EmailLogResponse | null;
+  error: EmailLogError | null;
+}
+
 export interface EmailLogResult {
   log: boolean;
 

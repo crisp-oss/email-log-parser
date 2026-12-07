@@ -111,6 +111,11 @@ const REGEXES = {
     // "550 5.1.1 User unknown" or "421-4.7.28 Rate limited"
     code: /^(\d{3})(?:[ \-]#?(\d\.\d{1,3}\.\d{1,3}))?(?=[ \-]|$)/,
 
+    // Notice: fallback when the response does not start with codes (eg. an \
+    //   unknown prefix); an enhanced code is required, to avoid matching \
+    //   numbers (eg. "remote said: 550 5.1.1 User unknown")
+    code_anywhere: /(?:^|\s)([245]\d{2})[ \-]#?(\d\.\d{1,3}\.\d{1,3})(?=[\s,;:.)]|$)/,
+
     // "(in reply to RCPT TO command)"
     command_reply: /\(in reply to (?:end of )?([A-Z ]{1,40}) command\)$/,
 

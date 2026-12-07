@@ -401,6 +401,59 @@ export function testDetails(test) {
   test.done();
 }
 
+export function testReadResponse(test) {
+  // Same results as full lines, from the status and reason alone (eg. as \
+  //   extracted by a log shipper: "status=bounced (<reason>)")
+  listFixtures().forEach((name) => {
+    const line = readLog(name).trim();
+    const full = parser.read(line);
+
+    if (full.event !== "delivery") {
+      return;
+    }
+
+    const reason = line.match(/ status=[A-Za-z]+ \((.*)\)$/);
+    const result = parser.readResponse(reason ? reason[1] : "", full.data.status);
+
+    test.deepEqual(result.response, full.data.response, `Response: ${name}`);
+    test.deepEqual(result.error, full.data.error, `Error: ${name}`);
+  });
+
+  // Expired, without reason
+  const expired = parser.readResponse("", "expired");
+
+  test.strictEqual(expired.response, null);
+  test.strictEqual(expired.error.type, "expired");
+  test.strictEqual(expired.error.permanent, true);
+
+  // Success, and unknown statuses without reason (eg. "done")
+  test.strictEqual(parser.readResponse("250 2.0.0 OK", "sent").error, null);
+  test.strictEqual(parser.readResponse("", "done").error, null);
+  test.deepEqual(parser.readResponse(null, null), { response: null, error: null });
+
+  // Statuses are case-insensitive
+  test.strictEqual(parser.readResponse("", "SOFTBOUNCE").error.temporary, true);
+
+  // No status, failure response
+  const nostatus = parser.readResponse(
+    "host mx.acme.com[198.51.100.1] said: 550 5.1.1 <john@acme.com>: User unknown (in reply to RCPT TO command)"
+  );
+
+  test.strictEqual(nostatus.error.type, "no_such_recipient");
+  test.strictEqual(nostatus.error.permanent, true);
+
+  // Unknown response prefix (codes are still found)
+  const unknown = parser.readResponse(
+    "remote mx.acme.com[198.51.100.1] answered: 550 5.1.1 This recipient cannot be located", "bounced"
+  );
+
+  test.strictEqual(unknown.response.code.basic, "550");
+  test.strictEqual(unknown.response.code.enhanced, "5.1.1");
+  test.strictEqual(unknown.error.type, "no_such_recipient");
+
+  test.done();
+}
+
 export function testReadAll(test) {
   const names = listFixtures().filter((name) => !["empty", "not_postfix"].includes(name));
   const text = names.map(readLog).join("\n") + "\n\n";

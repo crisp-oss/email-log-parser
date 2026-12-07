@@ -12,7 +12,7 @@
 // PROJECT: LIB
 import Parser from "./parser.js";
 import REGEXES from "./regex.js";
-import { EmailLogResult } from "./types.js";
+import { EmailLogResult, EmailLogResponseResult } from "./types.js";
 
 /**
  * EmailLogParser
@@ -50,6 +50,16 @@ class EmailLogParser {
       line: line,
       data: parsed.data
     };
+  }
+
+  /**
+   * Parse a delivery response alone, with its status (eg. when only the \
+   *   reason of "status=bounced (...)" was kept from the log line)
+   */
+  public readResponse(
+    reason: string | null, status?: string | null
+  ): EmailLogResponseResult {
+    return this.parser.parseReason(reason, status || null);
   }
 
   /**

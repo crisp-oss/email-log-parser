@@ -9,6 +9,8 @@ Changelog
 - Parse `key=value` fields: sender, recipient, original recipient, message ID, client, relay, size, delays, DSN and status.
 - Parse remote responses: server, basic and enhanced codes, SMTP command and label (including multi-line responses).
 - Classify delivery errors by type, as temporary or permanent.
+- Add `readResponse(reason, status)`, to parse a delivery response alone (eg. from a log shipper).
+- Find SMTP codes anywhere in responses, when they do not start with them.
 - Add a coverage script, to measure parsing coverage over raw logs.
 - Add anonymized fixtures from real-world logs.
 - Add ReDoS regression tests, running hostile inputs against every regex.

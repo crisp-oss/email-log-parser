@@ -125,6 +125,34 @@ console.log(result);
 
 Lines that are not recognized return `{ log: false, event: null, line: null, data: null }`.
 
+### Parse a delivery response
+
+`readResponse(reason, status)` parses a delivery response alone, when only the reason of `status=... (<reason>)` was kept from the log line (eg. by a log shipper):
+* `reason` is the text between parentheses after the status (can be empty, eg. for expired messages);
+* `status` is the delivery status (eg. `sent`, `deferred`, `bounced`, `expired`), optional.
+
+It returns the same `response` and `error` as `read(line)` would in `data`:
+
+```js
+import EmailLogParser from "email-log-parser";
+
+const result = new EmailLogParser().readResponse(
+  "host mail.acme.com[198.51.100.53] said: 550 5.1.1 <john@acme.com> User unknown; rejecting (in reply to RCPT TO command)",
+  "bounced"
+);
+
+console.log(result.error);
+// {
+//   type: "no_such_recipient",
+//   temporary: false,
+//   permanent: true,
+//   blocked: false,
+//   spam: false
+// }
+```
+
+When `status` is missing or unknown, the error is detected from the response code (if any).
+
 ### Events
 
 | Event | Example |

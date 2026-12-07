@@ -19,6 +19,7 @@ import {
   EmailLogServer,
   EmailLogDelays,
   EmailLogResponse,
+  EmailLogError,
   EmailLogCheck
 } from "./types.js";
 
@@ -29,6 +30,12 @@ import {
 const QUEUE_ID_NONE = "NOQUEUE";
 
 const STATUSES_SUCCESS = ["sent", "deliverable"];
+
+const STATUSES_FAILURE = [
+  "deferred", "bounced", "expired", "softbounce", "undeliverable"
+];
+
+const CODE_SUCCESS_PREFIX = "2";
 
 // Notice: separates the check from its "key=value" fields (eg. \
 //   "filter: header X-Mailer: Acme from host[1.2.3.4]; from=<...> ...")
@@ -180,6 +187,38 @@ class Parser {
     return {
       event: parsed.event,
       data: data
+    };
+  }
+
+  /**
+   * Parse a delivery response alone, with its status (eg. as extracted from \
+   *   "status=bounced (host x[1.2.3.4] said: 550 5.1.1 ...)")
+   */
+  public parseReason(
+    reason: string | null, status: string | null
+  ): { response: EmailLogResponse | null, error: EmailLogError | null } {
+    const text = (reason || "").trim();
+    const state = (status || "").trim().toLowerCase() || null;
+
+    const response = text ? this.parseResponse(text) : null;
+
+    let failed = false;
+
+    if (state !== null && STATUSES_FAILURE.includes(state) === true) {
+      failed = true;
+    } else if (state === null || STATUSES_SUCCESS.includes(state) === false) {
+      // Notice: unknown status, rely on the response (if any)
+      failed = (
+        response !== null &&
+          (response.code.basic || "").startsWith(CODE_SUCCESS_PREFIX) === false
+      );
+    }
+
+    return {
+      response: response,
+
+      error: (failed === true) ?
+        this.classifier.classify(state, response, null) : null
     };
   }
 
@@ -463,7 +502,10 @@ class Parser {
     }
 
     // Extract codes (eg. "550 5.1.1 ...")
-    const code = label.match(REGEXES.response.code);
+    const code = (
+      label.match(REGEXES.response.code) ||
+        label.match(REGEXES.response.code_anywhere)
+    );
 
     if (code !== null) {
       response.code.basic = code[1];
