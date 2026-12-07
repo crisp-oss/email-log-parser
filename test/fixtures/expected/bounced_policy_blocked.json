@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "policy",
+      "group": "rejected_policy",
       "temporary": false,
       "permanent": true,
       "blocked": true,

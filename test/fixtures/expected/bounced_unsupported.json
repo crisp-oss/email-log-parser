@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "unsupported",
+      "group": "rejected_message",
       "temporary": false,
       "permanent": true,
       "blocked": false,

@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "relay_denied",
+      "group": "domain_invalid",
       "temporary": false,
       "permanent": true,
       "blocked": true,

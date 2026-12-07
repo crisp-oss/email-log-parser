@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "reputation",
+      "group": "sender_reputation",
       "temporary": false,
       "permanent": true,
       "blocked": false,

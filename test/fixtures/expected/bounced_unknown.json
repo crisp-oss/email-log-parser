@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "unknown",
+      "group": "unknown",
       "temporary": false,
       "permanent": true,
       "blocked": false,

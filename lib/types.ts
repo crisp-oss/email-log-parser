@@ -83,6 +83,31 @@ export type EmailLogErrorType = (
   "unknown"
 );
 
+// Notice: coarse groups of error types, meaningful to end users (eg. as a \
+//   reason why a message could not be delivered)
+export type EmailLogErrorGroup = (
+  // Recipient address does not exist, or is disabled
+  "recipient_invalid" |
+  // Recipient domain has no mail server, or does not accept mail for it
+  "domain_invalid" |
+  // Recipient mailbox is full
+  "mailbox_full" |
+  // Message content is considered as spam
+  "rejected_spam" |
+  // Sender has a bad reputation (IP or domain), or sends too much
+  "sender_reputation" |
+  // Sender is blocked, or rejected by a recipient policy
+  "rejected_policy" |
+  // Message is not acceptable (eg. too large, too many recipients)
+  "rejected_message" |
+  // Recipient server is unreachable, or temporarily unavailable
+  "server_unavailable" |
+  // Message expired in queue, after retries
+  "expired" |
+  // Unclassified error
+  "unknown"
+);
+
 /**************************************************************************
  * INTERFACES
  ***************************************************************************/
@@ -134,6 +159,7 @@ export interface EmailLogResponse {
 
 export interface EmailLogError {
   type: EmailLogErrorType;
+  group: EmailLogErrorGroup;
 
   temporary: boolean;
   permanent: boolean;

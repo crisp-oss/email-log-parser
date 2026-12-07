@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "spam_content",
+      "group": "rejected_spam",
       "temporary": false,
       "permanent": true,
       "blocked": true,

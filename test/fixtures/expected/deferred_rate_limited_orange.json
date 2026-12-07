@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "rate_limited",
+      "group": "sender_reputation",
       "temporary": true,
       "permanent": false,
       "blocked": false,

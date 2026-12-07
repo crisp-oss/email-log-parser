@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "recipient_rate_limited",
+      "group": "server_unavailable",
       "temporary": true,
       "permanent": false,
       "blocked": false,

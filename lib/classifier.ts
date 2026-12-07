@@ -13,6 +13,7 @@
 import REGEXES from "./regex.js";
 import {
   EmailLogError,
+  EmailLogErrorGroup,
   EmailLogErrorType,
   EmailLogResponse
 } from "./types.js";
@@ -42,6 +43,42 @@ const ERROR_CODES: Record<string, EmailLogErrorType> = {
   "5.7.26": "authentication_failure"
 };
 
+const ERROR_GROUPS: Record<EmailLogErrorType, EmailLogErrorGroup> = {
+  no_such_recipient: "recipient_invalid",
+  recipient_disabled: "recipient_invalid",
+
+  server_unknown: "domain_invalid",
+  relay_denied: "domain_invalid",
+
+  mailbox_full: "mailbox_full",
+
+  spam_content: "rejected_spam",
+
+  reputation: "sender_reputation",
+  rate_limited: "sender_reputation",
+
+  blocked_by_recipient: "rejected_policy",
+  policy: "rejected_policy",
+  sender_rejected: "rejected_policy",
+  authentication_failure: "rejected_policy",
+
+  message_too_large: "rejected_message",
+  too_many_recipients: "rejected_message",
+  unsupported: "rejected_message",
+
+  connection_timeout: "server_unavailable",
+  connection_refused: "server_unavailable",
+  connection_lost: "server_unavailable",
+  tls_failure: "server_unavailable",
+  server_error: "server_unavailable",
+  greylisted: "server_unavailable",
+  recipient_rate_limited: "server_unavailable",
+
+  expired: "expired",
+
+  unknown: "unknown"
+};
+
 const STATUSES_TEMPORARY = ["deferred", "softbounce"];
 const STATUSES_PERMANENT = ["bounced", "expired", "undeliverable"];
 
@@ -69,6 +106,7 @@ class Classifier {
 
     return {
       type: type,
+      group: ERROR_GROUPS[type],
 
       temporary: severity === 4,
       permanent: severity === 5,

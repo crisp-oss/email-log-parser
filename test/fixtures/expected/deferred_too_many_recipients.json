@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "too_many_recipients",
+      "group": "rejected_message",
       "temporary": true,
       "permanent": false,
       "blocked": false,

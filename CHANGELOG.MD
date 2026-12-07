@@ -1,6 +1,10 @@
 Changelog
 =========
 
+## v1.1.0
+
+- Group error types in `error.group`, coarse reasons meaningful to end users.
+
 ## v1.0.0
 
 - Initial release.

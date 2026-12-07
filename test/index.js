@@ -401,6 +401,51 @@ export function testDetails(test) {
   test.done();
 }
 
+export function testErrorGroups(test) {
+  // Expected group of each error type (notice: groups are public reasons)
+  const GROUPS = {
+    deferred_reputation_gmail: "sender_reputation",
+    deferred_reputation_outlook: "sender_reputation",
+    deferred_rate_limited: "sender_reputation",
+    deferred_rate_limited_orange: "sender_reputation",
+    bounced_no_such_recipient: "recipient_invalid",
+    bounced_no_such_recipient_outlook: "recipient_invalid",
+    bounced_recipient_disabled_gmail: "recipient_invalid",
+    deferred_relay_denied: "domain_invalid",
+    deferred_relay_denied_outlook_tenant: "domain_invalid",
+    bounced_server_unknown_nullmx: "domain_invalid",
+    deferred_mailbox_full_gmail: "mailbox_full",
+    bounced_spam_content_gmail: "rejected_spam",
+    bounced_authentication_failure_gmail: "rejected_policy",
+    bounced_authentication_failure_orange: "rejected_policy",
+    bounced_blocked_by_recipient: "rejected_policy",
+    bounced_policy_mimecast: "rejected_policy",
+    bounced_too_many_recipients: "rejected_message",
+    bounced_unsupported: "rejected_message",
+    deferred_greylisted: "server_unavailable",
+    deferred_connection_timeout: "server_unavailable",
+    deferred_recipient_rate_limited_gmail: "server_unavailable",
+    deferred_tls_failure: "server_unavailable",
+    expired: "expired",
+    bounced_unknown: "unknown"
+  };
+
+  Object.entries(GROUPS).forEach(([name, group]) => {
+    test.strictEqual(parser.read(readLog(name)).data.error.group, group, `Group: ${name}`);
+  });
+
+  // Every error has a group
+  listFixtures().forEach((name) => {
+    const error = parser.read(readLog(name)).data?.error;
+
+    if (error) {
+      test.ok(typeof error.group === "string", `Missing group: ${name}`);
+    }
+  });
+
+  test.done();
+}
+
 export function testReadResponse(test) {
   // Same results as full lines, from the status and reason alone (eg. as \
   //   extracted by a log shipper: "status=bounced (<reason>)")

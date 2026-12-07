@@ -40,6 +40,7 @@
     "response": null,
     "error": {
       "type": "expired",
+      "group": "expired",
       "temporary": false,
       "permanent": true,
       "blocked": false,

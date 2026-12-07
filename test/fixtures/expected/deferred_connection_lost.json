@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "connection_lost",
+      "group": "server_unavailable",
       "temporary": true,
       "permanent": false,
       "blocked": false,

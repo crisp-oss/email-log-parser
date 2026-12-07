@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "server_unknown",
+      "group": "domain_invalid",
       "temporary": false,
       "permanent": true,
       "blocked": false,

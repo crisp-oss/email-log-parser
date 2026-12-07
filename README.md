@@ -110,6 +110,7 @@ console.log(result);
 //
 //     error: {
 //       type: "no_such_recipient",
+//       group: "recipient_invalid",
 //       temporary: false,
 //       permanent: true,
 //       blocked: false,
@@ -144,6 +145,7 @@ const result = new EmailLogParser().readResponse(
 console.log(result.error);
 // {
 //   type: "no_such_recipient",
+//   group: "recipient_invalid",
 //   temporary: false,
 //   permanent: true,
 //   blocked: false,
@@ -201,6 +203,23 @@ When `status` is missing or unknown, the error is detected from the response cod
 | `unsupported` | Message requires an unsupported extension (eg. SMTPUTF8) |
 | `expired` | Message expired in queue |
 | `unknown` | Unclassified error |
+
+### Error groups
+
+Error types are also grouped in `group`, a coarse reason meaningful to end users (eg. why a message could not be delivered):
+
+| Group | Error types |
+|---|---|
+| `recipient_invalid` | `no_such_recipient`, `recipient_disabled` |
+| `domain_invalid` | `server_unknown`, `relay_denied` |
+| `mailbox_full` | `mailbox_full` |
+| `rejected_spam` | `spam_content` |
+| `sender_reputation` | `reputation`, `rate_limited` |
+| `rejected_policy` | `blocked_by_recipient`, `policy`, `sender_rejected`, `authentication_failure` |
+| `rejected_message` | `message_too_large`, `too_many_recipients`, `unsupported` |
+| `server_unavailable` | `connection_timeout`, `connection_refused`, `connection_lost`, `tls_failure`, `server_error`, `greylisted`, `recipient_rate_limited` |
+| `expired` | `expired` |
+| `unknown` | `unknown` |
 
 ## Contributing
 

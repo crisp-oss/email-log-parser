@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "mailbox_full",
+      "group": "mailbox_full",
       "temporary": false,
       "permanent": true,
       "blocked": false,

@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "sender_rejected",
+      "group": "rejected_policy",
       "temporary": false,
       "permanent": true,
       "blocked": false,

@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "connection_timeout",
+      "group": "server_unavailable",
       "temporary": true,
       "permanent": false,
       "blocked": false,

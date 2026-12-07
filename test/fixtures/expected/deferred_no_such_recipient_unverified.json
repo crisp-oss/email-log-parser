@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "no_such_recipient",
+      "group": "recipient_invalid",
       "temporary": true,
       "permanent": false,
       "blocked": false,

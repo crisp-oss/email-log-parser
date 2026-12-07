@@ -54,6 +54,7 @@
     },
     "error": {
       "type": "authentication_failure",
+      "group": "rejected_policy",
       "temporary": false,
       "permanent": true,
       "blocked": true,
