@@ -1,0 +1,1 @@
+Dec 03 00:00:06 mailer postfix/qmgr[122]: 2B3C4D5E6F: from=<>, size=8772, nrcpt=1 (queue active)

@@ -1,0 +1,1 @@
+Dec 03 15:26:36 mailer postfix/smtp[4825]: B0C1D2E3F4: to=<john@acme.be>, relay=none, delay=57, delays=0.09/0.03/57/0, tls=may?, dsn=4.4.1, status=deferred (connect to mx.acme.be[198.51.100.48]:25: Connection refused)

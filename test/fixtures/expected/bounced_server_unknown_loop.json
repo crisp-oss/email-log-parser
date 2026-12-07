@@ -1,0 +1,72 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 15:31:59",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 1995,
+    "queue_id": "E1F2A3B4D5",
+    "message": "to=<john@hotmial.com>, relay=none, delay=0.23, delays=0.1/0/0.13/0, dsn=5.4.6, status=bounced (mail for hotmial.com loops back to myself)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@hotmial.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "none",
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.23,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 0.13,
+      "transmission": 0
+    },
+    "dsn": "5.4.6",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "mail for hotmial.com loops back to myself",
+      "label": "mail for hotmial.com loops back to myself",
+      "suspended": false
+    },
+    "error": {
+      "type": "server_unknown",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@hotmial.com>",
+      "relay": "none",
+      "delay": "0.23",
+      "delays": "0.1/0/0.13/0",
+      "dsn": "5.4.6",
+      "status": "bounced"
+    }
+  }
+}

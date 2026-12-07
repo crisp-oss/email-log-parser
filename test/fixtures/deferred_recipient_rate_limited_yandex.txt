@@ -1,0 +1,1 @@
+Dec 03 16:05:07 mailer postfix/smtp[5651]: B8C9D0E1F2: to=<john@yandex.ru>, relay=mx.yandex.net[198.51.100.37]:25, delay=0.98, delays=0.1/0/0.47/0.41, tls=may, dsn=4.2.1, status=deferred (host mx.yandex.net[198.51.100.37] said: 450 4.2.1 The recipient has exceeded message rate limit. Try again later. 1796313906-AbCdEfGhIjK0-AbCdEfGh (in reply to RCPT TO command))

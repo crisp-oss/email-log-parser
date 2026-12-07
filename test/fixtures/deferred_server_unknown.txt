@@ -1,0 +1,1 @@
+Dec 03 13:23:49 mailer postfix/smtp[2222]: E7F8A9B0C1: to=<john@acme.org>, relay=none, delay=0.47, delays=0.09/0.02/0.36/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=acme.org type=MX: Host not found, try again)

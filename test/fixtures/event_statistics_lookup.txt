@@ -1,0 +1,1 @@
+Dec 03 00:05:20 mailer postfix/scache[40649]: statistics: domain lookup hits=0 miss=14 success=0%

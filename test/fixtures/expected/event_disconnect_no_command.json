@@ -1,0 +1,47 @@
+{
+  "log": true,
+  "event": "disconnect",
+  "line": {
+    "date": "Dec 03 00:00:10",
+    "host": "mailer",
+    "program": "postfix/submissions/smtpd",
+    "service": "smtpd",
+    "pid": 20353,
+    "queue_id": null,
+    "message": "disconnect from monitor-1.acme.net[192.0.2.20] commands=0/0"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": "monitor-1.acme.net",
+      "ip": "192.0.2.20",
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": null,
+    "error": null,
+    "check": null,
+    "fields": {
+      "commands": "0/0"
+    }
+  }
+}

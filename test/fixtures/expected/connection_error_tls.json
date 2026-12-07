@@ -1,0 +1,65 @@
+{
+  "log": true,
+  "event": "tls_error",
+  "line": {
+    "date": "Dec 03 04:34:55",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 33463,
+    "queue_id": null,
+    "message": "SSL_connect error to mail.acme.ro[198.51.100.72]:25: -1"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mail.acme.ro",
+      "ip": "198.51.100.72",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "SSL_connect error to mail.acme.ro[198.51.100.72]:25: -1",
+      "label": "SSL_connect error to mail.acme.ro[198.51.100.72]:25: -1",
+      "suspended": false
+    },
+    "error": {
+      "type": "tls_failure",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {}
+  }
+}

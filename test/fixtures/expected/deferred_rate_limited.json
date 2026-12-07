@@ -1,0 +1,74 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:00:04",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 29000,
+    "queue_id": "C3D4E5F6A7",
+    "message": "to=<john@acme.com>, relay=mx.acme.com[198.51.100.34]:25, conn_use=9, delay=21303, delays=21286/15/1/1, tls=may?, dsn=4.7.1, status=deferred (host mx.acme.com[198.51.100.34] said: 450 4.7.1 Error: too much mail from 203.0.113.11 (in reply to MAIL FROM command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx.acme.com",
+      "ip": "198.51.100.34",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 21303,
+    "delays": {
+      "before_queue": 21286,
+      "in_queue": 15,
+      "connection": 1,
+      "transmission": 1
+    },
+    "dsn": "4.7.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "450",
+        "enhanced": "4.7.1"
+      },
+      "server": {
+        "hostname": "mx.acme.com",
+        "ip": "198.51.100.34",
+        "port": null
+      },
+      "command": "MAIL FROM",
+      "text": "host mx.acme.com[198.51.100.34] said: 450 4.7.1 Error: too much mail from 203.0.113.11 (in reply to MAIL FROM command)",
+      "label": "Error: too much mail from 203.0.113.11",
+      "suspended": false
+    },
+    "error": {
+      "type": "rate_limited",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "mx.acme.com[198.51.100.34]:25",
+      "conn_use": "9",
+      "delay": "21303",
+      "delays": "21286/15/1/1",
+      "tls": "may?",
+      "dsn": "4.7.1",
+      "status": "deferred"
+    }
+  }
+}

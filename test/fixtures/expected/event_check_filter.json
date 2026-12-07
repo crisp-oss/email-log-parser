@@ -1,0 +1,55 @@
+{
+  "log": true,
+  "event": "check",
+  "line": {
+    "date": "Dec 03 00:00:13",
+    "host": "mailer",
+    "program": "postfix/cleanup",
+    "service": "cleanup",
+    "pid": 40554,
+    "queue_id": "5E6F7A8B9C",
+    "message": "filter: header X-Mailer-Host: 1 from submitter-1.acme.net[192.0.2.10]; from=<bounces+0a1b2c3d4e5f6000@support.acme.com> to=<john@gmail.com> proto=ESMTP helo=<outbound-1.acme.net>: relay:"
+  },
+  "data": {
+    "sender": "bounces+0a1b2c3d4e5f6000@support.acme.com",
+    "recipient": "john@gmail.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": "submitter-1.acme.net",
+      "ip": "192.0.2.10",
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": null,
+    "error": null,
+    "check": {
+      "action": "filter",
+      "target": "header",
+      "text": "X-Mailer-Host: 1",
+      "argument": "relay:"
+    },
+    "fields": {
+      "from": "<bounces+0a1b2c3d4e5f6000@support.acme.com>",
+      "to": "<john@gmail.com>",
+      "proto": "ESMTP",
+      "helo": "<outbound-1.acme.net>"
+    }
+  }
+}

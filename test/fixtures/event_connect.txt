@@ -1,0 +1,1 @@
+Dec 03 00:00:13 mailer postfix/submissions/smtpd[40530]: connect from submitter-1.acme.net[192.0.2.10]

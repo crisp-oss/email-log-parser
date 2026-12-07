@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:00:06",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 20305,
+    "queue_id": "F4A5B6C7D8",
+    "message": "to=<john@acme.com>, relay=mail.acme.cloud[198.51.100.53]:25, delay=0.44, delays=0.12/0/0.25/0.07, tls=may, dsn=5.1.1, status=bounced (host mail.acme.cloud[198.51.100.53] said: 550 5.1.1 <john@acme.com> User unknown; rejecting (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mail.acme.cloud",
+      "ip": "198.51.100.53",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.44,
+    "delays": {
+      "before_queue": 0.12,
+      "in_queue": 0,
+      "connection": 0.25,
+      "transmission": 0.07
+    },
+    "dsn": "5.1.1",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": "5.1.1"
+      },
+      "server": {
+        "hostname": "mail.acme.cloud",
+        "ip": "198.51.100.53",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host mail.acme.cloud[198.51.100.53] said: 550 5.1.1 <john@acme.com> User unknown; rejecting (in reply to RCPT TO command)",
+      "label": "<john@acme.com> User unknown; rejecting",
+      "suspended": false
+    },
+    "error": {
+      "type": "no_such_recipient",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "mail.acme.cloud[198.51.100.53]:25",
+      "delay": "0.44",
+      "delays": "0.12/0/0.25/0.07",
+      "tls": "may",
+      "dsn": "5.1.1",
+      "status": "bounced"
+    }
+  }
+}

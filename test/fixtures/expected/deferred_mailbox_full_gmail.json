@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:01:58",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 40502,
+    "queue_id": "F6A7B8C9D0",
+    "message": "to=<john@gmail.com>, relay=alt1.gmail-smtp-in.l.google.com[198.51.100.32]:25, delay=19128, delays=19128/0.01/0.27/0.16, tls=may, dsn=4.2.2, status=deferred (host alt1.gmail-smtp-in.l.google.com[198.51.100.32] said: 452-4.2.2 The recipient's inbox is out of storage space. Please direct the 452-4.2.2 recipient to 452 4.2.2  https://support.google.com/mail/?p=OverQuotaTemp a1b2c3d4e5f60-1a2b3c4d5e6si1234567a12.352 - gsmtp (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@gmail.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "alt1.gmail-smtp-in.l.google.com",
+      "ip": "198.51.100.32",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 19128,
+    "delays": {
+      "before_queue": 19128,
+      "in_queue": 0.01,
+      "connection": 0.27,
+      "transmission": 0.16
+    },
+    "dsn": "4.2.2",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "452",
+        "enhanced": "4.2.2"
+      },
+      "server": {
+        "hostname": "alt1.gmail-smtp-in.l.google.com",
+        "ip": "198.51.100.32",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host alt1.gmail-smtp-in.l.google.com[198.51.100.32] said: 452-4.2.2 The recipient's inbox is out of storage space. Please direct the 452-4.2.2 recipient to 452 4.2.2  https://support.google.com/mail/?p=OverQuotaTemp a1b2c3d4e5f60-1a2b3c4d5e6si1234567a12.352 - gsmtp (in reply to RCPT TO command)",
+      "label": "The recipient's inbox is out of storage space. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaTemp a1b2c3d4e5f60-1a2b3c4d5e6si1234567a12.352 - gsmtp",
+      "suspended": false
+    },
+    "error": {
+      "type": "mailbox_full",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@gmail.com>",
+      "relay": "alt1.gmail-smtp-in.l.google.com[198.51.100.32]:25",
+      "delay": "19128",
+      "delays": "19128/0.01/0.27/0.16",
+      "tls": "may",
+      "dsn": "4.2.2",
+      "status": "deferred"
+    }
+  }
+}

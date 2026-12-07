@@ -1,0 +1,72 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:00:46",
+    "host": "mailer",
+    "program": "postfix/error",
+    "service": "error",
+    "pid": 30360,
+    "queue_id": "A9B0C1D2E3",
+    "message": "to=<john@phone.acme.com>, relay=none, delay=0.1, delays=0.09/0/0/0, dsn=4.4.1, status=deferred (delivery temporarily suspended: connect to phone.acme.com[198.51.100.47]:25: Connection timed out)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@phone.acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "none",
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.1,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 0,
+      "transmission": 0
+    },
+    "dsn": "4.4.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "phone.acme.com",
+        "ip": "198.51.100.47",
+        "port": 25
+      },
+      "command": null,
+      "text": "delivery temporarily suspended: connect to phone.acme.com[198.51.100.47]:25: Connection timed out",
+      "label": "Connection timed out",
+      "suspended": true
+    },
+    "error": {
+      "type": "connection_timeout",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@phone.acme.com>",
+      "relay": "none",
+      "delay": "0.1",
+      "delays": "0.09/0/0/0",
+      "dsn": "4.4.1",
+      "status": "deferred"
+    }
+  }
+}

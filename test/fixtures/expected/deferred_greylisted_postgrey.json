@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 08:02:17",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 35540,
+    "queue_id": "F2A3B4C5D6",
+    "message": "to=<jane@acme.com>, relay=mx2.acme.com[198.51.100.41]:25, delay=23, delays=0.1/0/21/2.1, tls=may, dsn=4.2.0, status=deferred (host mx2.acme.com[198.51.100.41] said: 450 4.2.0 <jane@acme.com>: Recipient address rejected: Greylisted, see http://postgrey.schweikert.ch/help/acme.com.html (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "jane@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx2.acme.com",
+      "ip": "198.51.100.41",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 23,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 21,
+      "transmission": 2.1
+    },
+    "dsn": "4.2.0",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "450",
+        "enhanced": "4.2.0"
+      },
+      "server": {
+        "hostname": "mx2.acme.com",
+        "ip": "198.51.100.41",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host mx2.acme.com[198.51.100.41] said: 450 4.2.0 <jane@acme.com>: Recipient address rejected: Greylisted, see http://postgrey.schweikert.ch/help/acme.com.html (in reply to RCPT TO command)",
+      "label": "<jane@acme.com>: Recipient address rejected: Greylisted, see http://postgrey.schweikert.ch/help/acme.com.html",
+      "suspended": false
+    },
+    "error": {
+      "type": "greylisted",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<jane@acme.com>",
+      "relay": "mx2.acme.com[198.51.100.41]:25",
+      "delay": "23",
+      "delays": "0.1/0/21/2.1",
+      "tls": "may",
+      "dsn": "4.2.0",
+      "status": "deferred"
+    }
+  }
+}

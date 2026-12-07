@@ -1,0 +1,72 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "2026-12-07T12:00:02.123456+00:00",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 12346,
+    "queue_id": "4dLkvq2kJlz1xyz",
+    "message": "to=<jane@acme.com>, relay=mx.acme.com[192.0.2.11]:25, delay=301, delays=0.1/0/300/0.9, dsn=4.7.28, status=deferred (host mx.acme.com[192.0.2.11] said: 421-4.7.28 Our system has detected an unusual rate of unsolicited mail (in reply to end of DATA command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "jane@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx.acme.com",
+      "ip": "192.0.2.11",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 301,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 300,
+      "transmission": 0.9
+    },
+    "dsn": "4.7.28",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "421",
+        "enhanced": "4.7.28"
+      },
+      "server": {
+        "hostname": "mx.acme.com",
+        "ip": "192.0.2.11",
+        "port": null
+      },
+      "command": "DATA",
+      "text": "host mx.acme.com[192.0.2.11] said: 421-4.7.28 Our system has detected an unusual rate of unsolicited mail (in reply to end of DATA command)",
+      "label": "Our system has detected an unusual rate of unsolicited mail",
+      "suspended": false
+    },
+    "error": {
+      "type": "reputation",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": true
+    },
+    "check": null,
+    "fields": {
+      "to": "<jane@acme.com>",
+      "relay": "mx.acme.com[192.0.2.11]:25",
+      "delay": "301",
+      "delays": "0.1/0/300/0.9",
+      "dsn": "4.7.28",
+      "status": "deferred"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "log": true,
+  "event": "delivery_attempt",
+  "line": {
+    "date": "Dec 03 08:25:46",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 45862,
+    "queue_id": "C1D2E3F4B5",
+    "message": "host acme-fr.mail.protection.outlook.com[198.51.100.69] said: 451 4.3.2 Temporary server error. Please try again later ATTR2 [AB1CDEF00000000.eurprd04.prod.outlook.com 2026-12-03T08:25:46.420Z 08DF000000000000] (in reply to MAIL FROM command)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": "acme-fr.mail.protection.outlook.com",
+      "ip": "198.51.100.69",
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": {
+      "code": {
+        "basic": "451",
+        "enhanced": "4.3.2"
+      },
+      "server": {
+        "hostname": "acme-fr.mail.protection.outlook.com",
+        "ip": "198.51.100.69",
+        "port": null
+      },
+      "command": "MAIL FROM",
+      "text": "host acme-fr.mail.protection.outlook.com[198.51.100.69] said: 451 4.3.2 Temporary server error. Please try again later ATTR2 [AB1CDEF00000000.eurprd04.prod.outlook.com 2026-12-03T08:25:46.420Z 08DF000000000000] (in reply to MAIL FROM command)",
+      "label": "Temporary server error. Please try again later ATTR2 [AB1CDEF00000000.eurprd04.prod.outlook.com 2026-12-03T08:25:46.420Z 08DF000000000000]",
+      "suspended": false
+    },
+    "error": {
+      "type": "server_error",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {}
+  }
+}

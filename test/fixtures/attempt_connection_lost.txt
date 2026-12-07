@@ -1,0 +1,1 @@
+Dec 03 00:09:52 mailer postfix/smtp[40771]: F8A9B0C1E2: lost connection with outlook-com.olc.protection.outlook.com[198.51.100.66] while sending RCPT TO

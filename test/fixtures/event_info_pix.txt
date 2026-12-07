@@ -1,0 +1,1 @@
+Dec 03 00:49:50 mailer postfix/smtp[30851]: 8B9C0D1E2F: enabling PIX workarounds: disable_esmtp for mx1.example.com[198.51.100.20]:25

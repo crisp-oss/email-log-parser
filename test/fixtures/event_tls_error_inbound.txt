@@ -1,0 +1,1 @@
+Dec 03 00:00:13 mailer postfix/submissions/smtpd[40533]: SSL_accept error from monitor-1.acme.net[192.0.2.20]: lost connection

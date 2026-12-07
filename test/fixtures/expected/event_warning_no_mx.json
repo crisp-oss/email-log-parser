@@ -1,0 +1,45 @@
+{
+  "log": true,
+  "event": "warning",
+  "line": {
+    "date": "Dec 03 04:53:46",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 43619,
+    "queue_id": null,
+    "message": "warning: no MX host for example.com has a valid address record"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": null,
+    "error": null,
+    "check": null,
+    "fields": {}
+  }
+}

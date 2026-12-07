@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 23:05:06",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 12270,
+    "queue_id": "A1B2C3D4F5",
+    "message": "to=<john@acme.com.br>, relay=a.mx.acme.com.br[198.51.100.57]:25, delay=4.4, delays=0.09/0/3.1/1.2, tls=may, dsn=5.7.1, status=bounced (host a.mx.acme.com.br[198.51.100.57] said: 550 5.7.1 Mensagem nao aceita por motivos de politica para todos ou alguns destinatarios. Message not accepted for policy reasons for all or some recipients. See http://antispam.acme.com.br/postmaster/blocked_recipients.php?id=0000000000 (in reply to end of DATA command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com.br",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "a.mx.acme.com.br",
+      "ip": "198.51.100.57",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 4.4,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 3.1,
+      "transmission": 1.2
+    },
+    "dsn": "5.7.1",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": "5.7.1"
+      },
+      "server": {
+        "hostname": "a.mx.acme.com.br",
+        "ip": "198.51.100.57",
+        "port": null
+      },
+      "command": "DATA",
+      "text": "host a.mx.acme.com.br[198.51.100.57] said: 550 5.7.1 Mensagem nao aceita por motivos de politica para todos ou alguns destinatarios. Message not accepted for policy reasons for all or some recipients. See http://antispam.acme.com.br/postmaster/blocked_recipients.php?id=0000000000 (in reply to end of DATA command)",
+      "label": "Mensagem nao aceita por motivos de politica para todos ou alguns destinatarios. Message not accepted for policy reasons for all or some recipients. See http://antispam.acme.com.br/postmaster/blocked_recipients.php?id=0000000000",
+      "suspended": false
+    },
+    "error": {
+      "type": "policy",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com.br>",
+      "relay": "a.mx.acme.com.br[198.51.100.57]:25",
+      "delay": "4.4",
+      "delays": "0.09/0/3.1/1.2",
+      "tls": "may",
+      "dsn": "5.7.1",
+      "status": "bounced"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Dec 03 00:00:13 mailer postfix/submissions/smtpd[40530]: disconnect from submitter-1.acme.net[192.0.2.10] ehlo=1 mail=1 rcpt=1 data=1 quit=1 commands=5

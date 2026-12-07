@@ -1,0 +1,1 @@
+Dec 03 00:02:18 mailer postfix/smtp[40681]: F8A9B0C1D2: to=<john@acme.mx>, relay=none, delay=11356, delays=11336/0.44/20/0, tls=may?, dsn=4.4.1, status=deferred (connect to mail.acme.mx[198.51.100.46]:25: Connection timed out)

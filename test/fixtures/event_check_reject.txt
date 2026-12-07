@@ -1,0 +1,1 @@
+Dec  7 12:00:04 mailer postfix/smtpd[2002]: NOQUEUE: reject: RCPT from unknown[198.51.100.7]: 554 5.7.1 <spam@acme.com>: Relay access denied; from=<spam@example.net> to=<spam@acme.com> proto=ESMTP helo=<example.net>

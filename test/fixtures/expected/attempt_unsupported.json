@@ -1,0 +1,65 @@
+{
+  "log": true,
+  "event": "delivery_attempt",
+  "line": {
+    "date": "Dec 03 13:10:24",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 1900,
+    "queue_id": "E3F4A5B6C7",
+    "message": "message requires SMTPUTF8, but no server was found that supports SMTPUTF8. The last attempted server was mx01.mail.com[198.51.100.70]"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "message requires SMTPUTF8, but no server was found that supports SMTPUTF8. The last attempted server was mx01.mail.com[198.51.100.70]",
+      "label": "message requires SMTPUTF8, but no server was found that supports SMTPUTF8. The last attempted server was mx01.mail.com[198.51.100.70]",
+      "suspended": false
+    },
+    "error": {
+      "type": "unsupported",
+      "temporary": false,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {}
+  }
+}

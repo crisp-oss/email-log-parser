@@ -1,0 +1,1 @@
+Dec 03 22:22:38 mailer postfix/smtp[11970]: D8E9F0A1B2: to=<john@acme.com.br>, relay=br108.hostgator.com.br[198.51.100.56]:25, delay=13, delays=0.09/0/7.2/5.3, tls=may, dsn=5.0.0, status=bounced (host br108.hostgator.com.br[198.51.100.56] said: 550 Mailbox is full / Blocks limit exceeded / Inode limit exceeded (in reply to RCPT TO command))

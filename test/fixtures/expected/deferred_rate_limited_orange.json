@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 13:08:22",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 1912,
+    "queue_id": "E5F6A7B8C9",
+    "message": "to=<john@orange.fr>, relay=smtp-in2.orange.fr[198.51.100.36]:25, delay=1.1, delays=0.09/0/0.4/0.6, tls=may, dsn=4.2.0, status=deferred (host smtp-in2.orange.fr[198.51.100.36] said: 421 4.2.0 ZAbCdEfGhIjKl Service refuse. Veuillez essayer plus tard. Service refused, please try later. OFR_989, please visit: https://postmaster.orange.fr/ [989] (in reply to end of DATA command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@orange.fr",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "smtp-in2.orange.fr",
+      "ip": "198.51.100.36",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 1.1,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 0.4,
+      "transmission": 0.6
+    },
+    "dsn": "4.2.0",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "421",
+        "enhanced": "4.2.0"
+      },
+      "server": {
+        "hostname": "smtp-in2.orange.fr",
+        "ip": "198.51.100.36",
+        "port": null
+      },
+      "command": "DATA",
+      "text": "host smtp-in2.orange.fr[198.51.100.36] said: 421 4.2.0 ZAbCdEfGhIjKl Service refuse. Veuillez essayer plus tard. Service refused, please try later. OFR_989, please visit: https://postmaster.orange.fr/ [989] (in reply to end of DATA command)",
+      "label": "ZAbCdEfGhIjKl Service refuse. Veuillez essayer plus tard. Service refused, please try later. OFR_989, please visit: https://postmaster.orange.fr/ [989]",
+      "suspended": false
+    },
+    "error": {
+      "type": "rate_limited",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@orange.fr>",
+      "relay": "smtp-in2.orange.fr[198.51.100.36]:25",
+      "delay": "1.1",
+      "delays": "0.09/0/0.4/0.6",
+      "tls": "may",
+      "dsn": "4.2.0",
+      "status": "deferred"
+    }
+  }
+}

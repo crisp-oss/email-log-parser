@@ -1,0 +1,1 @@
+Dec 03 22:58:28 mailer postfix/smtp[12271]: B4C5D6E7A8: to=<john@acme.com.br>, relay=acme.com.br[198.51.100.64]:25, delay=44, delays=0.09/0.01/23/20, tls=may, dsn=5.0.0, status=bounced (host acme.com.br[198.51.100.64] said: 550  (in reply to RCPT TO command))

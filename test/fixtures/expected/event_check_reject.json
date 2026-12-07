@@ -1,0 +1,75 @@
+{
+  "log": true,
+  "event": "check",
+  "line": {
+    "date": "Dec  7 12:00:04",
+    "host": "mailer",
+    "program": "postfix/smtpd",
+    "service": "smtpd",
+    "pid": 2002,
+    "queue_id": null,
+    "message": "reject: RCPT from unknown[198.51.100.7]: 554 5.7.1 <spam@acme.com>: Relay access denied; from=<spam@example.net> to=<spam@acme.com> proto=ESMTP helo=<example.net>"
+  },
+  "data": {
+    "sender": "spam@example.net",
+    "recipient": "spam@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": "unknown",
+      "ip": "198.51.100.7",
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": {
+      "code": {
+        "basic": "554",
+        "enhanced": "5.7.1"
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "554 5.7.1 <spam@acme.com>: Relay access denied",
+      "label": "<spam@acme.com>: Relay access denied",
+      "suspended": false
+    },
+    "error": {
+      "type": "relay_denied",
+      "temporary": false,
+      "permanent": true,
+      "blocked": true,
+      "spam": true
+    },
+    "check": {
+      "action": "reject",
+      "target": "RCPT",
+      "text": "554 5.7.1 <spam@acme.com>: Relay access denied",
+      "argument": null
+    },
+    "fields": {
+      "from": "<spam@example.net>",
+      "to": "<spam@acme.com>",
+      "proto": "ESMTP",
+      "helo": "<example.net>"
+    }
+  }
+}

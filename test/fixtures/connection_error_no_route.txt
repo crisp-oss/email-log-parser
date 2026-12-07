@@ -1,0 +1,1 @@
+Dec 03 09:07:36 mailer postfix/smtp[35855]: connect to pmx.acme.bg[198.51.100.71]:25: No route to host

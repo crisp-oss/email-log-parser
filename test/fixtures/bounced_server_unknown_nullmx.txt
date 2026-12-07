@@ -1,0 +1,1 @@
+Dec 03 13:59:34 mailer postfix/smtp[2862]: D0E1F2A3C4: to=<john@example.com>, relay=none, delay=0.11, delays=0.09/0/0.01/0, dsn=5.1.0, status=bounced (Domain example.com does not accept mail (nullMX))

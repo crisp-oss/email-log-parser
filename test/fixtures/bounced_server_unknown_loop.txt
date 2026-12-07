@@ -1,0 +1,1 @@
+Dec 03 15:31:59 mailer postfix/smtp[1995]: E1F2A3B4D5: to=<john@hotmial.com>, relay=none, delay=0.23, delays=0.1/0/0.13/0, dsn=5.4.6, status=bounced (mail for hotmial.com loops back to myself)

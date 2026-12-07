@@ -1,0 +1,1 @@
+Dec 03 00:00:04 mailer postfix/smtp[29000]: C3D4E5F6A7: to=<john@acme.com>, relay=mx.acme.com[198.51.100.34]:25, conn_use=9, delay=21303, delays=21286/15/1/1, tls=may?, dsn=4.7.1, status=deferred (host mx.acme.com[198.51.100.34] said: 450 4.7.1 Error: too much mail from 203.0.113.11 (in reply to MAIL FROM command))

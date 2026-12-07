@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 04:40:23",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 22765,
+    "queue_id": "A7B8C9D0E1",
+    "message": "to=<john@gmail.com>, relay=alt1.gmail-smtp-in.l.google.com[198.51.100.32]:25, delay=0.49, delays=0.1/0/0.33/0.06, tls=may, dsn=4.2.1, status=deferred (host alt1.gmail-smtp-in.l.google.com[198.51.100.32] said: 450-4.2.1 The user you are trying to contact is receiving mail at a rate that 450-4.2.1 prevents additional messages from being delivered. Please resend your 450-4.2.1 message at a later time. If the user is able to receive mail at that 450-4.2.1 time, your message will be delivered. For more information, go to 450 4.2.1  https://support.google.com/mail/?p=ReceivingRate a1b2c3d4e5f60-1a2b3c4d5e6si1234567a12.32 - gsmtp (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@gmail.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "alt1.gmail-smtp-in.l.google.com",
+      "ip": "198.51.100.32",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.49,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 0.33,
+      "transmission": 0.06
+    },
+    "dsn": "4.2.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "450",
+        "enhanced": "4.2.1"
+      },
+      "server": {
+        "hostname": "alt1.gmail-smtp-in.l.google.com",
+        "ip": "198.51.100.32",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host alt1.gmail-smtp-in.l.google.com[198.51.100.32] said: 450-4.2.1 The user you are trying to contact is receiving mail at a rate that 450-4.2.1 prevents additional messages from being delivered. Please resend your 450-4.2.1 message at a later time. If the user is able to receive mail at that 450-4.2.1 time, your message will be delivered. For more information, go to 450 4.2.1  https://support.google.com/mail/?p=ReceivingRate a1b2c3d4e5f60-1a2b3c4d5e6si1234567a12.32 - gsmtp (in reply to RCPT TO command)",
+      "label": "The user you are trying to contact is receiving mail at a rate that prevents additional messages from being delivered. Please resend your message at a later time. If the user is able to receive mail at that time, your message will be delivered. For more information, go to https://support.google.com/mail/?p=ReceivingRate a1b2c3d4e5f60-1a2b3c4d5e6si1234567a12.32 - gsmtp",
+      "suspended": false
+    },
+    "error": {
+      "type": "recipient_rate_limited",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@gmail.com>",
+      "relay": "alt1.gmail-smtp-in.l.google.com[198.51.100.32]:25",
+      "delay": "0.49",
+      "delays": "0.1/0/0.33/0.06",
+      "tls": "may",
+      "dsn": "4.2.1",
+      "status": "deferred"
+    }
+  }
+}

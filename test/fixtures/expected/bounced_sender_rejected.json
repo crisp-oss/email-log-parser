@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 02:06:19",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 31768,
+    "queue_id": "C9D0E1F2B3",
+    "message": "to=<john@privaterelay.appleid.com>, relay=smtp1.privaterelay.appleid.com[198.51.100.62]:25, delay=1.5, delays=0.24/0/1/0.23, tls=may, dsn=5.1.1, status=bounced (host smtp1.privaterelay.appleid.com[198.51.100.62] said: 550 5.1.1 <bounces+0a1b2c3d4e5f6000@acme.on.crisp.email>: unauthorized sender (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@privaterelay.appleid.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "smtp1.privaterelay.appleid.com",
+      "ip": "198.51.100.62",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 1.5,
+    "delays": {
+      "before_queue": 0.24,
+      "in_queue": 0,
+      "connection": 1,
+      "transmission": 0.23
+    },
+    "dsn": "5.1.1",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": "5.1.1"
+      },
+      "server": {
+        "hostname": "smtp1.privaterelay.appleid.com",
+        "ip": "198.51.100.62",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host smtp1.privaterelay.appleid.com[198.51.100.62] said: 550 5.1.1 <bounces+0a1b2c3d4e5f6000@acme.on.crisp.email>: unauthorized sender (in reply to RCPT TO command)",
+      "label": "<bounces+0a1b2c3d4e5f6000@acme.on.crisp.email>: unauthorized sender",
+      "suspended": false
+    },
+    "error": {
+      "type": "sender_rejected",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@privaterelay.appleid.com>",
+      "relay": "smtp1.privaterelay.appleid.com[198.51.100.62]:25",
+      "delay": "1.5",
+      "delays": "0.24/0/1/0.23",
+      "tls": "may",
+      "dsn": "5.1.1",
+      "status": "bounced"
+    }
+  }
+}

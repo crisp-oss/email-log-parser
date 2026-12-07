@@ -1,0 +1,1 @@
+Dec 03 08:02:17 mailer postfix/smtp[35540]: F2A3B4C5D6: to=<jane@acme.com>, relay=mx2.acme.com[198.51.100.41]:25, delay=23, delays=0.1/0/21/2.1, tls=may, dsn=4.2.0, status=deferred (host mx2.acme.com[198.51.100.41] said: 450 4.2.0 <jane@acme.com>: Recipient address rejected: Greylisted, see http://postgrey.schweikert.ch/help/acme.com.html (in reply to RCPT TO command))

@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 05:46:09",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 44040,
+    "queue_id": "E1F2A3B4C5",
+    "message": "to=<john@acme.com>, relay=mx2.zoho.com[198.51.100.40]:25, delay=3, delays=0.09/0.02/2.6/0.3, tls=may, dsn=4.7.1, status=deferred (host mx2.zoho.com[198.51.100.40] said: 451 4.7.1 Greylisted, try again after some time (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx2.zoho.com",
+      "ip": "198.51.100.40",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 3,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0.02,
+      "connection": 2.6,
+      "transmission": 0.3
+    },
+    "dsn": "4.7.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "451",
+        "enhanced": "4.7.1"
+      },
+      "server": {
+        "hostname": "mx2.zoho.com",
+        "ip": "198.51.100.40",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host mx2.zoho.com[198.51.100.40] said: 451 4.7.1 Greylisted, try again after some time (in reply to RCPT TO command)",
+      "label": "Greylisted, try again after some time",
+      "suspended": false
+    },
+    "error": {
+      "type": "greylisted",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "mx2.zoho.com[198.51.100.40]:25",
+      "delay": "3",
+      "delays": "0.09/0.02/2.6/0.3",
+      "tls": "may",
+      "dsn": "4.7.1",
+      "status": "deferred"
+    }
+  }
+}

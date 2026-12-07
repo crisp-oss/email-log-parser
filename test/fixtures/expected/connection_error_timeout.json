@@ -1,0 +1,65 @@
+{
+  "log": true,
+  "event": "connection_error",
+  "line": {
+    "date": "Dec 03 00:02:18",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 40677,
+    "queue_id": null,
+    "message": "connect to mail.acme.mx[198.51.100.46]:25: Connection timed out"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mail.acme.mx",
+      "ip": "198.51.100.46",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "mail.acme.mx",
+        "ip": "198.51.100.46",
+        "port": 25
+      },
+      "command": null,
+      "text": "connect to mail.acme.mx[198.51.100.46]:25: Connection timed out",
+      "label": "Connection timed out",
+      "suspended": false
+    },
+    "error": {
+      "type": "connection_timeout",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {}
+  }
+}

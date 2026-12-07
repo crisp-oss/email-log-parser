@@ -1,0 +1,1 @@
+2026-12-07T12:00:02.123456+00:00 mailer postfix/smtp[12346]: 4dLkvq2kJlz1xyz: to=<jane@acme.com>, relay=mx.acme.com[192.0.2.11]:25, delay=301, delays=0.1/0/300/0.9, dsn=4.7.28, status=deferred (host mx.acme.com[192.0.2.11] said: 421-4.7.28 Our system has detected an unusual rate of unsolicited mail (in reply to end of DATA command))

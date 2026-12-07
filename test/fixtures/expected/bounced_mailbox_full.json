@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 22:22:38",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 11970,
+    "queue_id": "D8E9F0A1B2",
+    "message": "to=<john@acme.com.br>, relay=br108.hostgator.com.br[198.51.100.56]:25, delay=13, delays=0.09/0/7.2/5.3, tls=may, dsn=5.0.0, status=bounced (host br108.hostgator.com.br[198.51.100.56] said: 550 Mailbox is full / Blocks limit exceeded / Inode limit exceeded (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com.br",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "br108.hostgator.com.br",
+      "ip": "198.51.100.56",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 13,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 7.2,
+      "transmission": 5.3
+    },
+    "dsn": "5.0.0",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "br108.hostgator.com.br",
+        "ip": "198.51.100.56",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host br108.hostgator.com.br[198.51.100.56] said: 550 Mailbox is full / Blocks limit exceeded / Inode limit exceeded (in reply to RCPT TO command)",
+      "label": "Mailbox is full / Blocks limit exceeded / Inode limit exceeded",
+      "suspended": false
+    },
+    "error": {
+      "type": "mailbox_full",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com.br>",
+      "relay": "br108.hostgator.com.br[198.51.100.56]:25",
+      "delay": "13",
+      "delays": "0.09/0/7.2/5.3",
+      "tls": "may",
+      "dsn": "5.0.0",
+      "status": "bounced"
+    }
+  }
+}

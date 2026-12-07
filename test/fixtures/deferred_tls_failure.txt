@@ -1,0 +1,1 @@
+Dec 03 14:31:35 mailer postfix/smtp[3589]: D2E3F4A5B6: to=<john@139.com>, relay=mx3.mail.139.com[198.51.100.50]:25, delay=124, delays=0.09/0.02/124/0, tls=may?, dsn=4.7.5, status=deferred (Cannot start TLS: handshake failure)

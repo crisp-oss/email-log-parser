@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 21:19:38",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 10957,
+    "queue_id": "C9D0E1F2A3",
+    "message": "to=<john@acme.com.br>, relay=mx.acme.com.br[198.51.100.38]:25, delay=3.5, delays=0.09/0/3.2/0.23, tls=may, dsn=4.7.1, status=deferred (host mx.acme.com.br[198.51.100.38] said: 454 4.7.1 <john@acme.com.br>: Relay access denied (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com.br",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx.acme.com.br",
+      "ip": "198.51.100.38",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 3.5,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 3.2,
+      "transmission": 0.23
+    },
+    "dsn": "4.7.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "454",
+        "enhanced": "4.7.1"
+      },
+      "server": {
+        "hostname": "mx.acme.com.br",
+        "ip": "198.51.100.38",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host mx.acme.com.br[198.51.100.38] said: 454 4.7.1 <john@acme.com.br>: Relay access denied (in reply to RCPT TO command)",
+      "label": "<john@acme.com.br>: Relay access denied",
+      "suspended": false
+    },
+    "error": {
+      "type": "relay_denied",
+      "temporary": true,
+      "permanent": false,
+      "blocked": true,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com.br>",
+      "relay": "mx.acme.com.br[198.51.100.38]:25",
+      "delay": "3.5",
+      "delays": "0.09/0/3.2/0.23",
+      "tls": "may",
+      "dsn": "4.7.1",
+      "status": "deferred"
+    }
+  }
+}

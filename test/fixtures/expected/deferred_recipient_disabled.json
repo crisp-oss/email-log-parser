@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 12:47:35",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 462,
+    "queue_id": "A3B4C5D6E7",
+    "message": "to=<john@laposte.net>, relay=smtpz4.laposte.net[198.51.100.42]:25, delay=0.26, delays=0.09/0/0.13/0.03, tls=may, dsn=4.2.1, status=deferred (host smtpz4.laposte.net[198.51.100.42] said: 450 4.2.1 <john@laposte.net>: Recipient address rejected: this mailbox is inactive and has been disabled (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@laposte.net",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "smtpz4.laposte.net",
+      "ip": "198.51.100.42",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.26,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 0.13,
+      "transmission": 0.03
+    },
+    "dsn": "4.2.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "450",
+        "enhanced": "4.2.1"
+      },
+      "server": {
+        "hostname": "smtpz4.laposte.net",
+        "ip": "198.51.100.42",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host smtpz4.laposte.net[198.51.100.42] said: 450 4.2.1 <john@laposte.net>: Recipient address rejected: this mailbox is inactive and has been disabled (in reply to RCPT TO command)",
+      "label": "<john@laposte.net>: Recipient address rejected: this mailbox is inactive and has been disabled",
+      "suspended": false
+    },
+    "error": {
+      "type": "recipient_disabled",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@laposte.net>",
+      "relay": "smtpz4.laposte.net[198.51.100.42]:25",
+      "delay": "0.26",
+      "delays": "0.09/0/0.13/0.03",
+      "tls": "may",
+      "dsn": "4.2.1",
+      "status": "deferred"
+    }
+  }
+}

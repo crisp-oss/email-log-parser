@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 19:12:02",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 9210,
+    "queue_id": "C1D2E3F4A5",
+    "message": "to=<john@acme.com>, relay=mx156.acme.com[198.51.100.49]:25, delay=13, delays=0.1/0/13/0, tls=may?, dsn=4.4.2, status=deferred (lost connection with mx156.acme.com[198.51.100.49] while receiving the initial server greeting)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx156.acme.com",
+      "ip": "198.51.100.49",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 13,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 13,
+      "transmission": 0
+    },
+    "dsn": "4.4.2",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "mx156.acme.com",
+        "ip": "198.51.100.49",
+        "port": null
+      },
+      "command": null,
+      "text": "lost connection with mx156.acme.com[198.51.100.49] while receiving the initial server greeting",
+      "label": "Lost connection while receiving the initial server greeting",
+      "suspended": false
+    },
+    "error": {
+      "type": "connection_lost",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "mx156.acme.com[198.51.100.49]:25",
+      "delay": "13",
+      "delays": "0.1/0/13/0",
+      "tls": "may?",
+      "dsn": "4.4.2",
+      "status": "deferred"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Dec 03 00:00:30 mailer postfix/error[24534]: D4E5F6A7B8: to=<john@acme.com>, relay=none, delay=0.12, delays=0.11/0/0/0.01, dsn=4.0.0, status=deferred (delivery temporarily suspended: host mail.acme.com[198.51.100.35] refused to talk to me: 451-The server has reached its limit for processing requests from your host.  451 Please try again later.)

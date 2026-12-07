@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:02:18",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 40681,
+    "queue_id": "F8A9B0C1D2",
+    "message": "to=<john@acme.mx>, relay=none, delay=11356, delays=11336/0.44/20/0, tls=may?, dsn=4.4.1, status=deferred (connect to mail.acme.mx[198.51.100.46]:25: Connection timed out)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.mx",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "none",
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 11356,
+    "delays": {
+      "before_queue": 11336,
+      "in_queue": 0.44,
+      "connection": 20,
+      "transmission": 0
+    },
+    "dsn": "4.4.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "mail.acme.mx",
+        "ip": "198.51.100.46",
+        "port": 25
+      },
+      "command": null,
+      "text": "connect to mail.acme.mx[198.51.100.46]:25: Connection timed out",
+      "label": "Connection timed out",
+      "suspended": false
+    },
+    "error": {
+      "type": "connection_timeout",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.mx>",
+      "relay": "none",
+      "delay": "11356",
+      "delays": "11336/0.44/20/0",
+      "tls": "may?",
+      "dsn": "4.4.1",
+      "status": "deferred"
+    }
+  }
+}

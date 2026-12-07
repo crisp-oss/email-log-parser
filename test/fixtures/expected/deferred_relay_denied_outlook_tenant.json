@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 21:57:18",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 11549,
+    "queue_id": "D0E1F2A3B4",
+    "message": "to=<john@acme.com.br>, relay=acme-com-br.mail.protection.outlook.com[198.51.100.39]:25, delay=5.4, delays=0.09/0/4.7/0.59, tls=may, dsn=4.4.4, status=deferred (host acme-com-br.mail.protection.outlook.com[198.51.100.39] said: 451 4.4.4 Mail received as unauthenticated, incoming to a recipient domain configured in a hosted tenant which has no mail-enabled subscriptions. ATTR5 [AB1CDEF00000000.BRAP284.PROD.OUTLOOK.COM 2026-12-03T21:57:17.879Z 08DF000000000000] (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com.br",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "acme-com-br.mail.protection.outlook.com",
+      "ip": "198.51.100.39",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 5.4,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 4.7,
+      "transmission": 0.59
+    },
+    "dsn": "4.4.4",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "451",
+        "enhanced": "4.4.4"
+      },
+      "server": {
+        "hostname": "acme-com-br.mail.protection.outlook.com",
+        "ip": "198.51.100.39",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host acme-com-br.mail.protection.outlook.com[198.51.100.39] said: 451 4.4.4 Mail received as unauthenticated, incoming to a recipient domain configured in a hosted tenant which has no mail-enabled subscriptions. ATTR5 [AB1CDEF00000000.BRAP284.PROD.OUTLOOK.COM 2026-12-03T21:57:17.879Z 08DF000000000000] (in reply to RCPT TO command)",
+      "label": "Mail received as unauthenticated, incoming to a recipient domain configured in a hosted tenant which has no mail-enabled subscriptions. ATTR5 [AB1CDEF00000000.BRAP284.PROD.OUTLOOK.COM 2026-12-03T21:57:17.879Z 08DF000000000000]",
+      "suspended": false
+    },
+    "error": {
+      "type": "relay_denied",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com.br>",
+      "relay": "acme-com-br.mail.protection.outlook.com[198.51.100.39]:25",
+      "delay": "5.4",
+      "delays": "0.09/0/4.7/0.59",
+      "tls": "may",
+      "dsn": "4.4.4",
+      "status": "deferred"
+    }
+  }
+}

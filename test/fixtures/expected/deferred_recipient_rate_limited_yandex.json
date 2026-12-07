@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 16:05:07",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 5651,
+    "queue_id": "B8C9D0E1F2",
+    "message": "to=<john@yandex.ru>, relay=mx.yandex.net[198.51.100.37]:25, delay=0.98, delays=0.1/0/0.47/0.41, tls=may, dsn=4.2.1, status=deferred (host mx.yandex.net[198.51.100.37] said: 450 4.2.1 The recipient has exceeded message rate limit. Try again later. 1796313906-AbCdEfGhIjK0-AbCdEfGh (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@yandex.ru",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx.yandex.net",
+      "ip": "198.51.100.37",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.98,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 0.47,
+      "transmission": 0.41
+    },
+    "dsn": "4.2.1",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "450",
+        "enhanced": "4.2.1"
+      },
+      "server": {
+        "hostname": "mx.yandex.net",
+        "ip": "198.51.100.37",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host mx.yandex.net[198.51.100.37] said: 450 4.2.1 The recipient has exceeded message rate limit. Try again later. 1796313906-AbCdEfGhIjK0-AbCdEfGh (in reply to RCPT TO command)",
+      "label": "The recipient has exceeded message rate limit. Try again later. 1796313906-AbCdEfGhIjK0-AbCdEfGh",
+      "suspended": false
+    },
+    "error": {
+      "type": "recipient_rate_limited",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@yandex.ru>",
+      "relay": "mx.yandex.net[198.51.100.37]:25",
+      "delay": "0.98",
+      "delays": "0.1/0/0.47/0.41",
+      "tls": "may",
+      "dsn": "4.2.1",
+      "status": "deferred"
+    }
+  }
+}

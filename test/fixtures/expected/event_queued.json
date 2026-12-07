@@ -1,0 +1,49 @@
+{
+  "log": true,
+  "event": "queued",
+  "line": {
+    "date": "Dec 03 00:00:00",
+    "host": "mailer",
+    "program": "postfix/qmgr",
+    "service": "qmgr",
+    "pid": 122,
+    "queue_id": "1A2B3C4D5E",
+    "message": "from=<postmaster@acme.com>, size=7193, nrcpt=1 (queue active)"
+  },
+  "data": {
+    "sender": "postmaster@acme.com",
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": 7193,
+    "nrcpt": 1,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": null,
+    "error": null,
+    "check": null,
+    "fields": {
+      "from": "<postmaster@acme.com>",
+      "size": "7193",
+      "nrcpt": "1"
+    }
+  }
+}

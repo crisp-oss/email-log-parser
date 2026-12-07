@@ -1,0 +1,1 @@
+Dec 03 13:59:59 mailer postfix/smtp[1416]: C3D4E5F6B7: to=<john@acme.ch>, relay=acme-ch.gate.seppmail.cloud[198.51.100.59]:25, delay=10329, delays=10281/0.02/39/9.1, tls=may, dsn=5.7.1, status=bounced (host acme-ch.gate.seppmail.cloud[198.51.100.59] said: 550 5.7.1 Sender manually blocked by recipient (0a1b2c3d4e5f60718293a4b5c6d7e8f9) (in reply to end of DATA command))

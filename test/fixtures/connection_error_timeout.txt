@@ -1,0 +1,1 @@
+Dec 03 00:02:18 mailer postfix/smtp[40677]: connect to mail.acme.mx[198.51.100.46]:25: Connection timed out

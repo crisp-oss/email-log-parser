@@ -1,0 +1,1 @@
+Dec 03 00:00:10 mailer postfix/submissions/smtpd[20353]: disconnect from monitor-1.acme.net[192.0.2.20] commands=0/0

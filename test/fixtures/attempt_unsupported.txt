@@ -1,0 +1,1 @@
+Dec 03 13:10:24 mailer postfix/smtp[1900]: E3F4A5B6C7: message requires SMTPUTF8, but no server was found that supports SMTPUTF8. The last attempted server was mx01.mail.com[198.51.100.70]

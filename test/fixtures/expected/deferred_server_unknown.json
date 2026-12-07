@@ -1,0 +1,72 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 13:23:49",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 2222,
+    "queue_id": "E7F8A9B0C1",
+    "message": "to=<john@acme.org>, relay=none, delay=0.47, delays=0.09/0.02/0.36/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=acme.org type=MX: Host not found, try again)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.org",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "none",
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.47,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0.02,
+      "connection": 0.36,
+      "transmission": 0
+    },
+    "dsn": "4.4.3",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "Host or domain name not found. Name service error for name=acme.org type=MX: Host not found, try again",
+      "label": "Host or domain name not found. Name service error for name=acme.org type=MX: Host not found, try again",
+      "suspended": false
+    },
+    "error": {
+      "type": "server_unknown",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.org>",
+      "relay": "none",
+      "delay": "0.47",
+      "delays": "0.09/0.02/0.36/0",
+      "dsn": "4.4.3",
+      "status": "deferred"
+    }
+  }
+}

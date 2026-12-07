@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:02:12",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 30269,
+    "queue_id": "C5D6E7F8A9",
+    "message": "to=<john@acme.nz>, relay=mail.acme.nz[198.51.100.44]:25, delay=3.2, delays=0.1/0/2.7/0.4, tls=may, dsn=4.1.8, status=deferred (host mail.acme.nz[198.51.100.44] said: 450 4.1.8 <bounces+0a1b2c3d4e5f6000@chat.acme.nz>: Sender address rejected: Domain not found (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.nz",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mail.acme.nz",
+      "ip": "198.51.100.44",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 3.2,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 2.7,
+      "transmission": 0.4
+    },
+    "dsn": "4.1.8",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "450",
+        "enhanced": "4.1.8"
+      },
+      "server": {
+        "hostname": "mail.acme.nz",
+        "ip": "198.51.100.44",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host mail.acme.nz[198.51.100.44] said: 450 4.1.8 <bounces+0a1b2c3d4e5f6000@chat.acme.nz>: Sender address rejected: Domain not found (in reply to RCPT TO command)",
+      "label": "<bounces+0a1b2c3d4e5f6000@chat.acme.nz>: Sender address rejected: Domain not found",
+      "suspended": false
+    },
+    "error": {
+      "type": "sender_rejected",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.nz>",
+      "relay": "mail.acme.nz[198.51.100.44]:25",
+      "delay": "3.2",
+      "delays": "0.1/0/2.7/0.4",
+      "tls": "may",
+      "dsn": "4.1.8",
+      "status": "deferred"
+    }
+  }
+}

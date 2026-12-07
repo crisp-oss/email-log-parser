@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:02:18",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 20432,
+    "queue_id": "B2C3D4E5F6",
+    "message": "to=<john@hotmail.com>, relay=hotmail-com.olc.protection.outlook.com[198.51.100.33]:25, delay=10785, delays=10782/0.91/2.3/0.11, tls=may, dsn=4.7.650, status=deferred (host hotmail-com.olc.protection.outlook.com[198.51.100.33] said: 451 4.7.650 The mail server [203.0.113.10] has been temporarily rate limited due to IP reputation. For e-mail delivery information, see https://aka.ms/postmaster (S775) [Name=Protocol Filter Agent][AGT=PFA][MxId=11BE000000000000] [AB1CDEF00000000.namprd02.prod.outlook.com 2026-12-03T00:02:18.123Z 08DF000000000000] (in reply to MAIL FROM command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@hotmail.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "hotmail-com.olc.protection.outlook.com",
+      "ip": "198.51.100.33",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 10785,
+    "delays": {
+      "before_queue": 10782,
+      "in_queue": 0.91,
+      "connection": 2.3,
+      "transmission": 0.11
+    },
+    "dsn": "4.7.650",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "451",
+        "enhanced": "4.7.650"
+      },
+      "server": {
+        "hostname": "hotmail-com.olc.protection.outlook.com",
+        "ip": "198.51.100.33",
+        "port": null
+      },
+      "command": "MAIL FROM",
+      "text": "host hotmail-com.olc.protection.outlook.com[198.51.100.33] said: 451 4.7.650 The mail server [203.0.113.10] has been temporarily rate limited due to IP reputation. For e-mail delivery information, see https://aka.ms/postmaster (S775) [Name=Protocol Filter Agent][AGT=PFA][MxId=11BE000000000000] [AB1CDEF00000000.namprd02.prod.outlook.com 2026-12-03T00:02:18.123Z 08DF000000000000] (in reply to MAIL FROM command)",
+      "label": "The mail server [203.0.113.10] has been temporarily rate limited due to IP reputation. For e-mail delivery information, see https://aka.ms/postmaster (S775) [Name=Protocol Filter Agent][AGT=PFA][MxId=11BE000000000000] [AB1CDEF00000000.namprd02.prod.outlook.com 2026-12-03T00:02:18.123Z 08DF000000000000]",
+      "suspended": false
+    },
+    "error": {
+      "type": "reputation",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@hotmail.com>",
+      "relay": "hotmail-com.olc.protection.outlook.com[198.51.100.33]:25",
+      "delay": "10785",
+      "delays": "10782/0.91/2.3/0.11",
+      "tls": "may",
+      "dsn": "4.7.650",
+      "status": "deferred"
+    }
+  }
+}

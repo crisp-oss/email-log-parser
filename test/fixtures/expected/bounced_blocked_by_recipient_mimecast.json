@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:00:34",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 30346,
+    "queue_id": "B2C3D4E5A6",
+    "message": "to=<john@acme.co.za>, relay=za-smtp-inbound-1.mimecast.co.za[198.51.100.58]:25, delay=3.6, delays=0.11/0/1.8/1.6, tls=may, dsn=5.0.0, status=bounced (host za-smtp-inbound-1.mimecast.co.za[198.51.100.58] said: 550 Rejected by header based manually Blocked Senders: messages@acme.on.crisp.email - https://community.mimecast.com/docs/DOC-1369#550 [AbCdEfGhIjKlMnOpQrStUv.za67] (in reply to end of DATA command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.co.za",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "za-smtp-inbound-1.mimecast.co.za",
+      "ip": "198.51.100.58",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 3.6,
+    "delays": {
+      "before_queue": 0.11,
+      "in_queue": 0,
+      "connection": 1.8,
+      "transmission": 1.6
+    },
+    "dsn": "5.0.0",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "za-smtp-inbound-1.mimecast.co.za",
+        "ip": "198.51.100.58",
+        "port": null
+      },
+      "command": "DATA",
+      "text": "host za-smtp-inbound-1.mimecast.co.za[198.51.100.58] said: 550 Rejected by header based manually Blocked Senders: messages@acme.on.crisp.email - https://community.mimecast.com/docs/DOC-1369#550 [AbCdEfGhIjKlMnOpQrStUv.za67] (in reply to end of DATA command)",
+      "label": "Rejected by header based manually Blocked Senders: messages@acme.on.crisp.email - https://community.mimecast.com/docs/DOC-1369#550 [AbCdEfGhIjKlMnOpQrStUv.za67]",
+      "suspended": false
+    },
+    "error": {
+      "type": "blocked_by_recipient",
+      "temporary": false,
+      "permanent": true,
+      "blocked": true,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.co.za>",
+      "relay": "za-smtp-inbound-1.mimecast.co.za[198.51.100.58]:25",
+      "delay": "3.6",
+      "delays": "0.11/0/1.8/1.6",
+      "tls": "may",
+      "dsn": "5.0.0",
+      "status": "bounced"
+    }
+  }
+}

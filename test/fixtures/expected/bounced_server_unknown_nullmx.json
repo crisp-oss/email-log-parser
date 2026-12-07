@@ -1,0 +1,72 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 13:59:34",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 2862,
+    "queue_id": "D0E1F2A3C4",
+    "message": "to=<john@example.com>, relay=none, delay=0.11, delays=0.09/0/0.01/0, dsn=5.1.0, status=bounced (Domain example.com does not accept mail (nullMX))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@example.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "none",
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.11,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 0.01,
+      "transmission": 0
+    },
+    "dsn": "5.1.0",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "Domain example.com does not accept mail (nullMX)",
+      "label": "Domain example.com does not accept mail (nullMX)",
+      "suspended": false
+    },
+    "error": {
+      "type": "server_unknown",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@example.com>",
+      "relay": "none",
+      "delay": "0.11",
+      "delays": "0.09/0/0.01/0",
+      "dsn": "5.1.0",
+      "status": "bounced"
+    }
+  }
+}

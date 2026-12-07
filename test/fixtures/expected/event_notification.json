@@ -1,0 +1,45 @@
+{
+  "log": true,
+  "event": "notification",
+  "line": {
+    "date": "Dec 03 00:08:47",
+    "host": "mailer",
+    "program": "postfix/bounce",
+    "service": "bounce",
+    "pid": 40746,
+    "queue_id": "6F7A8B9C0D",
+    "message": "sender non-delivery notification: 7A8B9C0D1E"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": "7A8B9C0D1E",
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": null,
+    "error": null,
+    "check": null,
+    "fields": {}
+  }
+}

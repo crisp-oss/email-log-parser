@@ -1,0 +1,1 @@
+Dec 03 12:49:59 mailer postfix/smtp[1551]: F2A3B4C5E6: to=<support@acme.com.br>, relay=inbound.acme.email[198.51.100.63]:25, delay=0.38, delays=0.1/0.05/0.1/0.14, tls=may, dsn=5.0.0, status=bounced (host inbound.acme.email[198.51.100.63] said: 550 Too many recipients (pre-process) (in reply to RCPT TO command))

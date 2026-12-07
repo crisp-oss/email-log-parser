@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 04:19:37",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 43340,
+    "queue_id": "A3B4C5D6F7",
+    "message": "to=<bounces+0a1b2c3d4e5f6000@support.acme.com>, relay=inbound.acme.email[198.51.100.63]:25, delay=0.04, delays=0/0.02/0.02/0, tls=may?, dsn=5.6.7, status=bounced (message requires SMTPUTF8, but no server was found that supports SMTPUTF8. The last attempted server was inbound.acme.email[198.51.100.63])"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "bounces+0a1b2c3d4e5f6000@support.acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "inbound.acme.email",
+      "ip": "198.51.100.63",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.04,
+    "delays": {
+      "before_queue": 0,
+      "in_queue": 0.02,
+      "connection": 0.02,
+      "transmission": 0
+    },
+    "dsn": "5.6.7",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "message requires SMTPUTF8, but no server was found that supports SMTPUTF8. The last attempted server was inbound.acme.email[198.51.100.63]",
+      "label": "message requires SMTPUTF8, but no server was found that supports SMTPUTF8. The last attempted server was inbound.acme.email[198.51.100.63]",
+      "suspended": false
+    },
+    "error": {
+      "type": "unsupported",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<bounces+0a1b2c3d4e5f6000@support.acme.com>",
+      "relay": "inbound.acme.email[198.51.100.63]:25",
+      "delay": "0.04",
+      "delays": "0/0.02/0.02/0",
+      "tls": "may?",
+      "dsn": "5.6.7",
+      "status": "bounced"
+    }
+  }
+}

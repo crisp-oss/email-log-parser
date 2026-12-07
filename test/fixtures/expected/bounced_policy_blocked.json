@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 10:22:53",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 37160,
+    "queue_id": "F6A7B8C9E0",
+    "message": "to=<john@acme.com>, relay=d000000a.ess.barracudanetworks.com[198.51.100.61]:25, delay=9.1, delays=0.1/0/1.5/7.5, tls=may, dsn=5.0.0, status=bounced (host d000000a.ess.barracudanetworks.com[198.51.100.61] said: 550 permanent failure for one or more recipients (john@acme.com:blocked) (in reply to end of DATA command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "d000000a.ess.barracudanetworks.com",
+      "ip": "198.51.100.61",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 9.1,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 1.5,
+      "transmission": 7.5
+    },
+    "dsn": "5.0.0",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "d000000a.ess.barracudanetworks.com",
+        "ip": "198.51.100.61",
+        "port": null
+      },
+      "command": "DATA",
+      "text": "host d000000a.ess.barracudanetworks.com[198.51.100.61] said: 550 permanent failure for one or more recipients (john@acme.com:blocked) (in reply to end of DATA command)",
+      "label": "permanent failure for one or more recipients (john@acme.com:blocked)",
+      "suspended": false
+    },
+    "error": {
+      "type": "policy",
+      "temporary": false,
+      "permanent": true,
+      "blocked": true,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "d000000a.ess.barracudanetworks.com[198.51.100.61]:25",
+      "delay": "9.1",
+      "delays": "0.1/0/1.5/7.5",
+      "tls": "may",
+      "dsn": "5.0.0",
+      "status": "bounced"
+    }
+  }
+}

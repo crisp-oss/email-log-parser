@@ -1,0 +1,1 @@
+Dec 03 21:19:38 mailer postfix/smtp[10957]: C9D0E1F2A3: to=<john@acme.com.br>, relay=mx.acme.com.br[198.51.100.38]:25, delay=3.5, delays=0.09/0/3.2/0.23, tls=may, dsn=4.7.1, status=deferred (host mx.acme.com.br[198.51.100.38] said: 454 4.7.1 <john@acme.com.br>: Relay access denied (in reply to RCPT TO command))

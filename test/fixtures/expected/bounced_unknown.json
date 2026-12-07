@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 22:58:28",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 12271,
+    "queue_id": "B4C5D6E7A8",
+    "message": "to=<john@acme.com.br>, relay=acme.com.br[198.51.100.64]:25, delay=44, delays=0.09/0.01/23/20, tls=may, dsn=5.0.0, status=bounced (host acme.com.br[198.51.100.64] said: 550  (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com.br",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "acme.com.br",
+      "ip": "198.51.100.64",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 44,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0.01,
+      "connection": 23,
+      "transmission": 20
+    },
+    "dsn": "5.0.0",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "acme.com.br",
+        "ip": "198.51.100.64",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host acme.com.br[198.51.100.64] said: 550  (in reply to RCPT TO command)",
+      "label": "",
+      "suspended": false
+    },
+    "error": {
+      "type": "unknown",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com.br>",
+      "relay": "acme.com.br[198.51.100.64]:25",
+      "delay": "44",
+      "delays": "0.09/0.01/23/20",
+      "tls": "may",
+      "dsn": "5.0.0",
+      "status": "bounced"
+    }
+  }
+}

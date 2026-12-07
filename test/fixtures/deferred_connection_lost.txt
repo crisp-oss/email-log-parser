@@ -1,0 +1,1 @@
+Dec 03 19:12:02 mailer postfix/smtp[9210]: C1D2E3F4A5: to=<john@acme.com>, relay=mx156.acme.com[198.51.100.49]:25, delay=13, delays=0.1/0/13/0, tls=may?, dsn=4.4.2, status=deferred (lost connection with mx156.acme.com[198.51.100.49] while receiving the initial server greeting)

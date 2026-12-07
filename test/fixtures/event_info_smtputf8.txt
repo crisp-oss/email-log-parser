@@ -1,0 +1,1 @@
+Dec 03 14:15:53 mailer postfix/smtp[855]: host mail.example.com[198.51.100.21] offers SMTPUTF8 support, but not 8BITMIME

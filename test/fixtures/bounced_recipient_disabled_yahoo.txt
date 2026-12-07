@@ -1,0 +1,1 @@
+Dec 03 12:04:12 mailer postfix/smtp[681]: C7D8E9F0A1: to=<john@yahoo.com>, relay=mta5.am0.yahoodns.net[198.51.100.55]:25, delay=1.9, delays=0.09/0/1.2/0.56, tls=may, dsn=5.0.0, status=bounced (host mta5.am0.yahoodns.net[198.51.100.55] said: 554 30 Sorry, your message to john@yahoo.com cannot be delivered. This mailbox is disabled (554.30). (in reply to end of DATA command))

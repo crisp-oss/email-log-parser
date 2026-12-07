@@ -1,0 +1,1 @@
+Dec 03 11:08:06 mailer postfix/master[1]: daemon started -- version 3.11.7, configuration /etc/postfix

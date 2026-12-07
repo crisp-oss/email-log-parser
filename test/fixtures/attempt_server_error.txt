@@ -1,0 +1,1 @@
+Dec 03 08:25:46 mailer postfix/smtp[45862]: C1D2E3F4B5: host acme-fr.mail.protection.outlook.com[198.51.100.69] said: 451 4.3.2 Temporary server error. Please try again later ATTR2 [AB1CDEF00000000.eurprd04.prod.outlook.com 2026-12-03T08:25:46.420Z 08DF000000000000] (in reply to MAIL FROM command)

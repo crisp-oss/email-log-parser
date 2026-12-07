@@ -1,0 +1,1 @@
+Dec 03 07:53:53 mailer postfix/smtp[23987]: E3F4A5B6C7: to=<john@acme.nl>, relay=mx.transip.email[198.51.100.51]:25, delay=0.3, delays=0.12/0/0.13/0.04, tls=may, dsn=4.5.3, status=deferred (host mx.transip.email[198.51.100.51] said: 452 4.5.3 Too many recipients (in reply to RCPT TO command))

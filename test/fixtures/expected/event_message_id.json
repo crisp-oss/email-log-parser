@@ -1,0 +1,47 @@
+{
+  "log": true,
+  "event": "message_id",
+  "line": {
+    "date": "Dec 03 00:00:00",
+    "host": "mailer",
+    "program": "postfix/cleanup",
+    "service": "cleanup",
+    "pid": 40534,
+    "queue_id": "1A2B3C4D5E",
+    "message": "message-id=<0a1b2c3d4e5f60718293a4b5c6d7e8f9@acme.com>"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": "0a1b2c3d4e5f60718293a4b5c6d7e8f9@acme.com",
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": null,
+    "error": null,
+    "check": null,
+    "fields": {
+      "message-id": "<0a1b2c3d4e5f60718293a4b5c6d7e8f9@acme.com>"
+    }
+  }
+}

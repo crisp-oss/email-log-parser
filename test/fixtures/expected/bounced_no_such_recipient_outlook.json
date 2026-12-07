@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 01:54:33",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 41924,
+    "queue_id": "A5B6C7D8E9",
+    "message": "to=<john@acme.com>, relay=acme-com.mail.protection.outlook.com[198.51.100.54]:25, delay=0.4, delays=0.09/0.02/0.15/0.14, tls=may, dsn=5.4.1, status=bounced (host acme-com.mail.protection.outlook.com[198.51.100.54] said: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [AB1CDEF00000000.FRAP264.PROD.OUTLOOK.COM 2026-12-03T01:54:33.034Z 08DF000000000000] (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "acme-com.mail.protection.outlook.com",
+      "ip": "198.51.100.54",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.4,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0.02,
+      "connection": 0.15,
+      "transmission": 0.14
+    },
+    "dsn": "5.4.1",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "550",
+        "enhanced": "5.4.1"
+      },
+      "server": {
+        "hostname": "acme-com.mail.protection.outlook.com",
+        "ip": "198.51.100.54",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host acme-com.mail.protection.outlook.com[198.51.100.54] said: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [AB1CDEF00000000.FRAP264.PROD.OUTLOOK.COM 2026-12-03T01:54:33.034Z 08DF000000000000] (in reply to RCPT TO command)",
+      "label": "Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [AB1CDEF00000000.FRAP264.PROD.OUTLOOK.COM 2026-12-03T01:54:33.034Z 08DF000000000000]",
+      "suspended": false
+    },
+    "error": {
+      "type": "no_such_recipient",
+      "temporary": false,
+      "permanent": true,
+      "blocked": true,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "acme-com.mail.protection.outlook.com[198.51.100.54]:25",
+      "delay": "0.4",
+      "delays": "0.09/0.02/0.15/0.14",
+      "tls": "may",
+      "dsn": "5.4.1",
+      "status": "bounced"
+    }
+  }
+}

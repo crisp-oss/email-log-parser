@@ -1,0 +1,65 @@
+{
+  "log": true,
+  "event": "delivery_attempt",
+  "line": {
+    "date": "Dec 03 07:32:44",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 45160,
+    "queue_id": "D6E7F8A9C0",
+    "message": "host mx01.t-online.de[198.51.100.65] refused to talk to me: 554 IP=203.0.113.14 - None/bad reputation. Ask your postmaster for help or to contact postmaster@t-online.de for reset. (NOWL)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": "mx01.t-online.de",
+      "ip": "198.51.100.65",
+      "port": null
+    },
+    "relay": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": {
+      "code": {
+        "basic": "554",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "mx01.t-online.de",
+        "ip": "198.51.100.65",
+        "port": null
+      },
+      "command": null,
+      "text": "host mx01.t-online.de[198.51.100.65] refused to talk to me: 554 IP=203.0.113.14 - None/bad reputation. Ask your postmaster for help or to contact postmaster@t-online.de for reset. (NOWL)",
+      "label": "IP=203.0.113.14 - None/bad reputation. Ask your postmaster for help or to contact postmaster@t-online.de for reset. (NOWL)",
+      "suspended": false
+    },
+    "error": {
+      "type": "reputation",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {}
+  }
+}

@@ -1,0 +1,1 @@
+Dec 03 08:58:42 mailer postfix/smtp[46364]: A9B0C1D2F3: lost connection with smtp5.privaterelay.appleid.com[198.51.100.67] while receiving the initial server greeting

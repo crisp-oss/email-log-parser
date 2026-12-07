@@ -1,0 +1,1 @@
+Dec 03 13:10:23 mailer postfix/smtp[1924]: B0C1D2E3A4: conversation with mail.acme.com.br[198.51.100.68] timed out while sending MAIL FROM

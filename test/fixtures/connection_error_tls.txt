@@ -1,0 +1,1 @@
+Dec 03 04:34:55 mailer postfix/smtp[33463]: SSL_connect error to mail.acme.ro[198.51.100.72]:25: -1

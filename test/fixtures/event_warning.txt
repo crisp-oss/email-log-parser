@@ -1,0 +1,1 @@
+Dec 03 15:10:10 mailer postfix/smtp[4133]: warning: numeric domain name in resource data of MX record for example.com: 198.51.100.7

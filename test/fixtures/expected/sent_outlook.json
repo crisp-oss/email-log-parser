@@ -1,0 +1,67 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:00:18",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 20396,
+    "queue_id": "9C0D1E2F3A",
+    "message": "to=<john@acme.com>, relay=acme-com.mail.protection.outlook.com[198.51.100.31]:25, delay=2.6, delays=0.1/0/1.1/1.4, tls=may, dsn=2.6.0, status=sent (250 2.6.0 <0a1b2c3d4e5f6000_s.0a1b2c3d4e5f6000.o@acme.on.crisp.email> [InternalId=12345678901234, Hostname=AB1CD23EF4567.namprd16.prod.outlook.com] 24615 bytes in 0.233, 103.134 KB/sec Queued mail for delivery)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "acme-com.mail.protection.outlook.com",
+      "ip": "198.51.100.31",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 2.6,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0,
+      "connection": 1.1,
+      "transmission": 1.4
+    },
+    "dsn": "2.6.0",
+    "status": "sent",
+    "response": {
+      "code": {
+        "basic": "250",
+        "enhanced": "2.6.0"
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "250 2.6.0 <0a1b2c3d4e5f6000_s.0a1b2c3d4e5f6000.o@acme.on.crisp.email> [InternalId=12345678901234, Hostname=AB1CD23EF4567.namprd16.prod.outlook.com] 24615 bytes in 0.233, 103.134 KB/sec Queued mail for delivery",
+      "label": "<0a1b2c3d4e5f6000_s.0a1b2c3d4e5f6000.o@acme.on.crisp.email> [InternalId=12345678901234, Hostname=AB1CD23EF4567.namprd16.prod.outlook.com] 24615 bytes in 0.233, 103.134 KB/sec Queued mail for delivery",
+      "suspended": false
+    },
+    "error": null,
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "acme-com.mail.protection.outlook.com[198.51.100.31]:25",
+      "delay": "2.6",
+      "delays": "0.1/0/1.1/1.4",
+      "tls": "may",
+      "dsn": "2.6.0",
+      "status": "sent"
+    }
+  }
+}

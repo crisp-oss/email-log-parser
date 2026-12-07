@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 07:53:53",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 23987,
+    "queue_id": "E3F4A5B6C7",
+    "message": "to=<john@acme.nl>, relay=mx.transip.email[198.51.100.51]:25, delay=0.3, delays=0.12/0/0.13/0.04, tls=may, dsn=4.5.3, status=deferred (host mx.transip.email[198.51.100.51] said: 452 4.5.3 Too many recipients (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.nl",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx.transip.email",
+      "ip": "198.51.100.51",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.3,
+    "delays": {
+      "before_queue": 0.12,
+      "in_queue": 0,
+      "connection": 0.13,
+      "transmission": 0.04
+    },
+    "dsn": "4.5.3",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "452",
+        "enhanced": "4.5.3"
+      },
+      "server": {
+        "hostname": "mx.transip.email",
+        "ip": "198.51.100.51",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host mx.transip.email[198.51.100.51] said: 452 4.5.3 Too many recipients (in reply to RCPT TO command)",
+      "label": "Too many recipients",
+      "suspended": false
+    },
+    "error": {
+      "type": "too_many_recipients",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.nl>",
+      "relay": "mx.transip.email[198.51.100.51]:25",
+      "delay": "0.3",
+      "delays": "0.12/0/0.13/0.04",
+      "tls": "may",
+      "dsn": "4.5.3",
+      "status": "deferred"
+    }
+  }
+}

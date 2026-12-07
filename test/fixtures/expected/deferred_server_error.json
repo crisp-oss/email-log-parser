@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 03:50:02",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 43074,
+    "queue_id": "D6E7F8A9B0",
+    "message": "to=<john@acme.com>, relay=usb-smtp-inbound-1.mimecast.com[198.51.100.45]:25, delay=6.2, delays=0.1/0.02/4.8/1.3, tls=may, dsn=4.0.0, status=deferred (host usb-smtp-inbound-1.mimecast.com[198.51.100.45] said: 451 Internal resource temporarily unavailable - https://community.mimecast.com/docs/DOC-1369#451 [AbCdEfGhIjKlMnOpQrStUv.usb70] (in reply to RCPT TO command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "usb-smtp-inbound-1.mimecast.com",
+      "ip": "198.51.100.45",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 6.2,
+    "delays": {
+      "before_queue": 0.1,
+      "in_queue": 0.02,
+      "connection": 4.8,
+      "transmission": 1.3
+    },
+    "dsn": "4.0.0",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "451",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "usb-smtp-inbound-1.mimecast.com",
+        "ip": "198.51.100.45",
+        "port": null
+      },
+      "command": "RCPT TO",
+      "text": "host usb-smtp-inbound-1.mimecast.com[198.51.100.45] said: 451 Internal resource temporarily unavailable - https://community.mimecast.com/docs/DOC-1369#451 [AbCdEfGhIjKlMnOpQrStUv.usb70] (in reply to RCPT TO command)",
+      "label": "Internal resource temporarily unavailable - https://community.mimecast.com/docs/DOC-1369#451 [AbCdEfGhIjKlMnOpQrStUv.usb70]",
+      "suspended": false
+    },
+    "error": {
+      "type": "server_error",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "usb-smtp-inbound-1.mimecast.com[198.51.100.45]:25",
+      "delay": "6.2",
+      "delays": "0.1/0.02/4.8/1.3",
+      "tls": "may",
+      "dsn": "4.0.0",
+      "status": "deferred"
+    }
+  }
+}

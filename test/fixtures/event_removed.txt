@@ -1,0 +1,1 @@
+Dec 03 00:00:00 mailer postfix/qmgr[122]: 3C4D5E6F7A: removed

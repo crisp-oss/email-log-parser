@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 16:39:01",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 3922,
+    "queue_id": "B8C9D0E1A2",
+    "message": "to=<john@orange.fr>, relay=smtp-in2.orange.fr[198.51.100.36]:25, delay=3.4, delays=0.09/0.02/0.12/3.2, tls=may, dsn=5.1.0, status=bounced (host smtp-in2.orange.fr[198.51.100.36] said: 501 5.1.0 ZAbCdEfGhIjKl Emetteur invalide, Veuillez verifier la configuration SPF/DNS de votre nom de domaine. Invalid Sender. SPF check failed, please verify the SPF/DNS configuration for your domain name. OFR_398, please visit: https://postmaster.orange.fr/ [398] (in reply to MAIL FROM command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@orange.fr",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "smtp-in2.orange.fr",
+      "ip": "198.51.100.36",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 3.4,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0.02,
+      "connection": 0.12,
+      "transmission": 3.2
+    },
+    "dsn": "5.1.0",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "501",
+        "enhanced": "5.1.0"
+      },
+      "server": {
+        "hostname": "smtp-in2.orange.fr",
+        "ip": "198.51.100.36",
+        "port": null
+      },
+      "command": "MAIL FROM",
+      "text": "host smtp-in2.orange.fr[198.51.100.36] said: 501 5.1.0 ZAbCdEfGhIjKl Emetteur invalide, Veuillez verifier la configuration SPF/DNS de votre nom de domaine. Invalid Sender. SPF check failed, please verify the SPF/DNS configuration for your domain name. OFR_398, please visit: https://postmaster.orange.fr/ [398] (in reply to MAIL FROM command)",
+      "label": "ZAbCdEfGhIjKl Emetteur invalide, Veuillez verifier la configuration SPF/DNS de votre nom de domaine. Invalid Sender. SPF check failed, please verify the SPF/DNS configuration for your domain name. OFR_398, please visit: https://postmaster.orange.fr/ [398]",
+      "suspended": false
+    },
+    "error": {
+      "type": "authentication_failure",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@orange.fr>",
+      "relay": "smtp-in2.orange.fr[198.51.100.36]:25",
+      "delay": "3.4",
+      "delays": "0.09/0.02/0.12/3.2",
+      "tls": "may",
+      "dsn": "5.1.0",
+      "status": "bounced"
+    }
+  }
+}

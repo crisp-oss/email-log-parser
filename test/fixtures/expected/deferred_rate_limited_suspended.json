@@ -1,0 +1,72 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 00:00:30",
+    "host": "mailer",
+    "program": "postfix/error",
+    "service": "error",
+    "pid": 24534,
+    "queue_id": "D4E5F6A7B8",
+    "message": "to=<john@acme.com>, relay=none, delay=0.12, delays=0.11/0/0/0.01, dsn=4.0.0, status=deferred (delivery temporarily suspended: host mail.acme.com[198.51.100.35] refused to talk to me: 451-The server has reached its limit for processing requests from your host.  451 Please try again later.)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@acme.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "none",
+      "ip": null,
+      "port": null
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 0.12,
+    "delays": {
+      "before_queue": 0.11,
+      "in_queue": 0,
+      "connection": 0,
+      "transmission": 0.01
+    },
+    "dsn": "4.0.0",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": "451",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "mail.acme.com",
+        "ip": "198.51.100.35",
+        "port": null
+      },
+      "command": null,
+      "text": "delivery temporarily suspended: host mail.acme.com[198.51.100.35] refused to talk to me: 451-The server has reached its limit for processing requests from your host.  451 Please try again later.",
+      "label": "The server has reached its limit for processing requests from your host. Please try again later.",
+      "suspended": true
+    },
+    "error": {
+      "type": "rate_limited",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@acme.com>",
+      "relay": "none",
+      "delay": "0.12",
+      "delays": "0.11/0/0/0.01",
+      "dsn": "4.0.0",
+      "status": "deferred"
+    }
+  }
+}

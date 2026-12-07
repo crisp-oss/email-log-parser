@@ -1,0 +1,65 @@
+{
+  "log": true,
+  "event": "connection_error",
+  "line": {
+    "date": "Dec 03 09:07:36",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 35855,
+    "queue_id": null,
+    "message": "connect to pmx.acme.bg[198.51.100.71]:25: No route to host"
+  },
+  "data": {
+    "sender": null,
+    "recipient": null,
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "pmx.acme.bg",
+      "ip": "198.51.100.71",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": null,
+    "delays": {
+      "before_queue": null,
+      "in_queue": null,
+      "connection": null,
+      "transmission": null
+    },
+    "dsn": null,
+    "status": null,
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "pmx.acme.bg",
+        "ip": "198.51.100.71",
+        "port": 25
+      },
+      "command": null,
+      "text": "connect to pmx.acme.bg[198.51.100.71]:25: No route to host",
+      "label": "No route to host",
+      "suspended": false
+    },
+    "error": {
+      "type": "server_unknown",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {}
+  }
+}

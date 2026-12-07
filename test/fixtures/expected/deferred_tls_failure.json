@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 14:31:35",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 3589,
+    "queue_id": "D2E3F4A5B6",
+    "message": "to=<john@139.com>, relay=mx3.mail.139.com[198.51.100.50]:25, delay=124, delays=0.09/0.02/124/0, tls=may?, dsn=4.7.5, status=deferred (Cannot start TLS: handshake failure)"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@139.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mx3.mail.139.com",
+      "ip": "198.51.100.50",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 124,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0.02,
+      "connection": 124,
+      "transmission": 0
+    },
+    "dsn": "4.7.5",
+    "status": "deferred",
+    "response": {
+      "code": {
+        "basic": null,
+        "enhanced": null
+      },
+      "server": {
+        "hostname": null,
+        "ip": null,
+        "port": null
+      },
+      "command": null,
+      "text": "Cannot start TLS: handshake failure",
+      "label": "Cannot start TLS: handshake failure",
+      "suspended": false
+    },
+    "error": {
+      "type": "tls_failure",
+      "temporary": true,
+      "permanent": false,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@139.com>",
+      "relay": "mx3.mail.139.com[198.51.100.50]:25",
+      "delay": "124",
+      "delays": "0.09/0.02/124/0",
+      "tls": "may?",
+      "dsn": "4.7.5",
+      "status": "deferred"
+    }
+  }
+}

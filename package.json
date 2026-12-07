@@ -1,0 +1,55 @@
+{
+  "name": "email-log-parser",
+  "version": "1.0.0",
+  "description": "Parses email server logs (Postfix) and extracts delivery details",
+  "main": "dist/emaillogparser.js",
+  "types": "dist/emaillogparser.d.ts",
+  "homepage": "https://github.com/crisp-oss/email-log-parser",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/emaillogparser.d.ts",
+      "import": "./dist/emaillogparser.js",
+      "require": "./dist/emaillogparser.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/crisp-oss/email-log-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/crisp-oss/email-log-parser/issues"
+  },
+  "scripts": {
+    "build": "npx tsc",
+    "lint": "eslint .",
+    "unit": "node ./node_modules/nodeunit/bin/nodeunit test/index.js",
+    "test": "npm run unit && npm run lint",
+    "coverage": "node scripts/coverage.js",
+    "fixtures": "node test/generate.js"
+  },
+  "engines": {
+    "node": ">= 22.0.0"
+  },
+  "keywords": [
+    "parser",
+    "mail",
+    "email",
+    "log",
+    "logs",
+    "postfix",
+    "smtp",
+    "maillog"
+  ],
+  "author": "Crisp IM SAS",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "@typescript-eslint/eslint-plugin": "8.39.1",
+    "eslint": "9.39.1",
+    "eslint-plugin-crisp": "1.4.12",
+    "eslint-plugin-jsdoc": "54.1.0",
+    "nodeunit": "v0.11.3",
+    "typescript": "5.9.2"
+  }
+}

@@ -1,0 +1,1 @@
+Dec 03 00:02:12 mailer postfix/smtp[30269]: C5D6E7F8A9: to=<john@acme.nz>, relay=mail.acme.nz[198.51.100.44]:25, delay=3.2, delays=0.1/0/2.7/0.4, tls=may, dsn=4.1.8, status=deferred (host mail.acme.nz[198.51.100.44] said: 450 4.1.8 <bounces+0a1b2c3d4e5f6000@chat.acme.nz>: Sender address rejected: Domain not found (in reply to RCPT TO command))

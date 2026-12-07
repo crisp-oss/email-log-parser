@@ -1,0 +1,73 @@
+{
+  "log": true,
+  "event": "delivery",
+  "line": {
+    "date": "Dec 03 12:04:12",
+    "host": "mailer",
+    "program": "postfix/smtp",
+    "service": "smtp",
+    "pid": 681,
+    "queue_id": "C7D8E9F0A1",
+    "message": "to=<john@yahoo.com>, relay=mta5.am0.yahoodns.net[198.51.100.55]:25, delay=1.9, delays=0.09/0/1.2/0.56, tls=may, dsn=5.0.0, status=bounced (host mta5.am0.yahoodns.net[198.51.100.55] said: 554 30 Sorry, your message to john@yahoo.com cannot be delivered. This mailbox is disabled (554.30). (in reply to end of DATA command))"
+  },
+  "data": {
+    "sender": null,
+    "recipient": "john@yahoo.com",
+    "original_recipient": null,
+    "message_id": null,
+    "related_queue_id": null,
+    "client": {
+      "hostname": null,
+      "ip": null,
+      "port": null
+    },
+    "relay": {
+      "hostname": "mta5.am0.yahoodns.net",
+      "ip": "198.51.100.55",
+      "port": 25
+    },
+    "size": null,
+    "nrcpt": null,
+    "delay": 1.9,
+    "delays": {
+      "before_queue": 0.09,
+      "in_queue": 0,
+      "connection": 1.2,
+      "transmission": 0.56
+    },
+    "dsn": "5.0.0",
+    "status": "bounced",
+    "response": {
+      "code": {
+        "basic": "554",
+        "enhanced": null
+      },
+      "server": {
+        "hostname": "mta5.am0.yahoodns.net",
+        "ip": "198.51.100.55",
+        "port": null
+      },
+      "command": "DATA",
+      "text": "host mta5.am0.yahoodns.net[198.51.100.55] said: 554 30 Sorry, your message to john@yahoo.com cannot be delivered. This mailbox is disabled (554.30). (in reply to end of DATA command)",
+      "label": "30 Sorry, your message to john@yahoo.com cannot be delivered. This mailbox is disabled (554.30).",
+      "suspended": false
+    },
+    "error": {
+      "type": "recipient_disabled",
+      "temporary": false,
+      "permanent": true,
+      "blocked": false,
+      "spam": false
+    },
+    "check": null,
+    "fields": {
+      "to": "<john@yahoo.com>",
+      "relay": "mta5.am0.yahoodns.net[198.51.100.55]:25",
+      "delay": "1.9",
+      "delays": "0.09/0/1.2/0.56",
+      "tls": "may",
+      "dsn": "5.0.0",
+      "status": "bounced"
+    }
+  }
+}

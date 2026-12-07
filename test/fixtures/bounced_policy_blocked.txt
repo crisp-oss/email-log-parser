@@ -1,0 +1,1 @@
+Dec 03 10:22:53 mailer postfix/smtp[37160]: F6A7B8C9E0: to=<john@acme.com>, relay=d000000a.ess.barracudanetworks.com[198.51.100.61]:25, delay=9.1, delays=0.1/0/1.5/7.5, tls=may, dsn=5.0.0, status=bounced (host d000000a.ess.barracudanetworks.com[198.51.100.61] said: 550 permanent failure for one or more recipients (john@acme.com:blocked) (in reply to end of DATA command))
