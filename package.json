@@ -1,7 +1,7 @@
 {
   "name": "email-log-parser",
   "version": "1.0.0",
-  "description": "Parses email server logs (Postfix) and extracts delivery details",
+  "description": "Node library for parsing Postfix email logs and classifying delivery errors",
   "main": "dist/emaillogparser.js",
   "types": "dist/emaillogparser.d.ts",
   "homepage": "https://github.com/crisp-oss/email-log-parser",
